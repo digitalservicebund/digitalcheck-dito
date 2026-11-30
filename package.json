@@ -80,7 +80,7 @@
     "@types/react-dom": "^19.3.0",
     "dotenv": "^18.0.10",
     "eslint": "^9.39.5",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "eslint-import-resolver-typescript": "^4.4.5",
     "eslint-plugin-astro": "^3.2.1",
     "eslint-plugin-import": "^2.32.0",
