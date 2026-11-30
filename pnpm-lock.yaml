@@ -57,8 +57,8 @@ importers:
         specifier: github:digitalservicebund/astro-route-generator#0.4.3
         version: https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/9b0bfba2a1799cfa1a62e0ba22a835a51e82f0fa(astro@7.4.13(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       docx:
-        specifier: ^9.16.0
-        version: 9.16.0
+        specifier: ^9.16.1
+        version: 9.16.1
       file-saver:
         specifier: ^2.0.5
         version: 2.0.5
@@ -2252,8 +2252,8 @@ packages:
     resolution: {integrity: sha512-35mSku4ZXK0vfCuHEDAwt55dg2jNajHZ1odvF+8SSr82EsZY4QmXfuWso8oEd8zRhVObSN18aM0CjSdoBX7zIw==}
     engines: {node: '>=0.10.0'}
 
-  docx@9.16.0:
-    resolution: {integrity: sha512-fvAuqxV0705bEQ9OGPLt6onJqufGJTMS+b7PtRxNktea+iPWYgc1zO+OQBMW9ZmRLj9THTnOeiAoxTDz2ub0Fw==}
+  docx@9.16.1:
+    resolution: {integrity: sha512-AL6ECiw4TIz74jTk5/DpLCDNyhONelWLyLy35rKAbhihhpX28AuirWStdUsNn9DuTtzxCv+sT7Ta4WBlF7JixQ==}
     engines: {node: '>=16'}
 
   dom-accessibility-api@0.5.16:
@@ -6853,7 +6853,7 @@ snapshots:
     dependencies:
       esutils: 2.0.3
 
-  docx@9.16.0:
+  docx@9.16.1:
     dependencies:
       '@types/node': 26.6.11
       fflate: 0.8.3
