@@ -17,7 +17,10 @@ jobs:
           SLACK_BOT_TOKEN: ${{ secrets.SLACK_BOT_TOKEN }}
           SLACK_CHANNEL_ID: ${{ secrets.SLACK_CHANNEL_ID }}
           # exclude page-internal redirects, these are expected
+          # exclude interoperable-europe.ec.europa.eu: it rate-limits CI runners (429)
+          # even with throttled requests, and the action hardcodes --accept
           CHECK_ARGS: >-
             --exclude .js|/api/
             --exclude /grundlagen$
             --exclude /interoperabel/loesungen$
+            --exclude ^https://interoperable-europe\.ec\.europa\.eu/
