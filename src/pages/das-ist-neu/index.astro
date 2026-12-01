@@ -14,6 +14,9 @@ export const frontmatter = {
 
 const PAGE_SIZE = 9;
 
+// Items are sorted newest first
+const lastUpdate = news.items.find((item) => item.badge)!.badge!.text;
+
 // Year markers get the index of the following entry, so they appear together with it
 let entryCount = 0;
 const items = news.items.map((item) => ({
@@ -43,7 +46,7 @@ const items = news.items.map((item) => ({
         oder rufen Sie uns an unter{" "}
         <a href={contact.phone}>{contact.phoneDisplay}</a>.
       </p>
-      <Metadata lastUpdate="31.08.2026" />
+      <Metadata lastUpdate={lastUpdate} />
     </Hero>
     <section
       class="py-80"

@@ -27,7 +27,7 @@ export const news = {
     },
     {
       badge: {
-        text: "30.11.2026",
+        text: "01.12.2026",
       },
       headline: {
         text: "Aus digitalcheck.bund.de wird digitalcheck.gov.de",
