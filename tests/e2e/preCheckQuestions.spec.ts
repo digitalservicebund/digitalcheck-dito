@@ -2,11 +2,11 @@ import {
   assistent_vorpruefung,
   assistent_vorpruefung_ergebnis,
 } from "@/config/routes";
-import { preCheck } from "@/resources/content/vorpruefung";
+import { questionNames, resultRows } from "@/wizard/vorpruefungResult";
 import { expect, test } from "@playwright/test";
 import { waitForHydration } from "./helpers";
 
-const { questions } = preCheck;
+const questions = questionNames.map((name) => resultRows[name].route);
 
 const SIDEBAR_MIN_WIDTH = 900; // the sidebar is hidden below this width
 

@@ -17,7 +17,7 @@ import {
   prinzipien,
   type Route,
 } from "@/config/routes";
-import { preCheck } from "@/resources/content/vorpruefung";
+import { questionNames, resultRows } from "@/wizard/vorpruefungResult";
 import { waitForHydration } from "./helpers";
 
 function isSubpage(route: Pick<Route, "path">, parent: Pick<Route, "path">) {
@@ -73,8 +73,9 @@ test.describe("page titles", () => {
     await page.goto(assistent_vorpruefung.path);
     await expect(page).toHaveTitle(getExpectedTitle(assistent_vorpruefung));
 
-    await page.goto(preCheck.questions[0].path);
-    for (const question of preCheck.questions) {
+    const questions = questionNames.map((name) => resultRows[name].route);
+    await page.goto(questions[0].path);
+    for (const question of questions) {
       await page.waitForURL(question.path);
       await waitForHydration(page);
       await expect(page).toHaveTitle(getExpectedTitle(question));
