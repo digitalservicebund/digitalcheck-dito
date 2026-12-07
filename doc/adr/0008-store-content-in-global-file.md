@@ -3,6 +3,7 @@
 ## Status
 
 - 2024-05-23: Accepted
+- 2026-12-07: Superseded by [ADR 29](./0029-inline-content-in-pages.md)
 
 ## Context
 
