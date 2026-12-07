@@ -5,6 +5,10 @@ import { keyValueToMap } from "@/utils/keyValue.ts";
 
 export const DATA_SCHEMA_VERSION = "2";
 
+/** Shown in the Word document for unanswered fields */
+export const answerPlaceholder = "Hier ausfüllen";
+export const optionalAnswerPlaceholder = "Hier ausfüllen (falls relevant)";
+
 /** The answers to a Prinzip, the first one being the positive answer */
 export const principleAnswerOptions = [
   "Ja, gänzlich oder teilweise",

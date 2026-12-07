@@ -1,8 +1,8 @@
 import "./mockDocx.ts"; // set up mocks first
 
 import type { Prinzip } from "@/content.config";
-import { documentationDocument } from "@/resources/content/documentation-document";
 import {
+  optionalAnswerPlaceholder,
   principleAnswerOptions,
   type DocumentationData,
 } from "@/service/wordDocumentationExport/documentationData.ts";
@@ -11,7 +11,6 @@ import { describe, expect, it, vi } from "vitest";
 import { getTextFromTextRun } from "./testUtils.ts";
 import { buildPrinciplePatches } from "./wordDocumentation.ts";
 
-const { placeholderOptional } = documentationDocument;
 const [POSITIVE_ANSWER, NEGATIVE_ANSWER, IRRELEVANT_ANSWER] =
   principleAnswerOptions;
 
@@ -107,7 +106,7 @@ describe("wordDocumentationV2", () => {
 
       const p1aspects = patches["PRINCIPLE_1_ASPECTS"];
       expect(getTextFromTextRun(p1aspects.children[0])).toBe(
-        placeholderOptional,
+        optionalAnswerPlaceholder,
       );
     });
 
@@ -152,12 +151,12 @@ describe("wordDocumentationV2", () => {
 
       const p1reasoning = patches["PRINCIPLE_1_REASONING"];
       expect(getTextFromTextRun(p1reasoning.children[0])).toBe(
-        placeholderOptional,
+        optionalAnswerPlaceholder,
       );
 
       const p1aspects = patches["PRINCIPLE_1_ASPECTS"];
       expect(getTextFromTextRun(p1aspects.children[0])).toBe(
-        placeholderOptional,
+        optionalAnswerPlaceholder,
       );
     });
 
@@ -174,7 +173,7 @@ describe("wordDocumentationV2", () => {
 
       const p1aspects = patches["PRINCIPLE_1_ASPECTS"];
       expect(getTextFromTextRun(p1aspects.children[0])).toBe(
-        placeholderOptional,
+        optionalAnswerPlaceholder,
       );
 
       const p1reasoning = patches["PRINCIPLE_1_REASONING"];

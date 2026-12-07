@@ -14,9 +14,7 @@ fileignoreconfig:
     ignore_detectors: [filename]
   - filename: src/config/posthog.ts
     checksum: bfa6e5b573b6a00e9ca64d34be9c4cc9e35d91cf6753d751a3f4df7f334ea9c3
-  - filename: src/resources/content/das-ist-neu.ts
-    ignore_detectors: [filecontent]
-  - filename: src/resources/content/vorpruefung.ts # German text content misidentified as secret pattern
+  - filename: src/pages/das-ist-neu/_changelog.ts
     ignore_detectors: [filecontent]
   - filename: public/documents/interview-leitfaden/Akteurlandschaft_Analyse.pptx # Power Point
     ignore_detectors: [filecontent]
