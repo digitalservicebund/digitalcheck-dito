@@ -1,5 +1,5 @@
 import InputError from "@/components/InputError";
-import { contact } from "@/resources/content/shared/contact";
+import { contact } from "@/config/constants";
 import { mailto } from "@/utils/mailtoHelper";
 import { uppercaseFirst } from "@/utils/utilFunctions";
 import {

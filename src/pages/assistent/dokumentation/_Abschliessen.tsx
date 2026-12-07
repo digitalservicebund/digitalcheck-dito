@@ -1,5 +1,5 @@
+import { contact } from "@/config/constants";
 import type { Prinzip } from "@/content.config";
-import { contact } from "@/resources/content/shared/contact";
 import { uppercaseFirst } from "@/utils/utilFunctions";
 import { accusative, getPruefbereichData } from "@/wizard/pruefbereichSchema";
 import { $pruefbereich, wizardStores } from "@/wizard/stores";

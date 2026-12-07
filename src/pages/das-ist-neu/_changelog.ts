@@ -1,4 +1,9 @@
 import {
+  contact,
+  ZFL_BASE_URL,
+  ZFL_PATH_VISUALISIERUNGEN,
+} from "@/config/constants";
+import {
   assistent_dokumentation,
   bundeslaender,
   bundeslaender_brandenburg,
@@ -10,8 +15,6 @@ import {
   normenkontrollrat,
   prinzipien,
 } from "@/config/routes";
-import { ZFL_BASE_URL, ZFL_PATH_VISUALISIERUNGEN } from "@/resources/constants";
-import { contact } from "@/resources/content/shared/contact";
 import { dedent } from "@/utils/dedentMultilineStrings";
 
 export const changelogItems = [

@@ -1,8 +1,8 @@
-import { assistent_erarbeitung, prinzipien } from "@/config/routes";
 import {
   ZFL_BASE_URL,
   ZFL_PATH_TECHNISCHE_UMSETZBARKEIT,
-} from "@/resources/constants";
+} from "@/config/constants";
+import { assistent_erarbeitung, prinzipien } from "@/config/routes";
 import { expect, test } from "@playwright/test";
 
 const ROUTE_LANDING = "/";

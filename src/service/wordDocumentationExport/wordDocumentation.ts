@@ -1,7 +1,7 @@
+import { contact } from "@/config/constants";
 import { templateDokumentationDerDigitaltauglichkeitInteroperabilitaet_docx } from "@/config/downloads";
 import type { Prinzip } from "@/content.config";
 import { documentationDocument } from "@/resources/content/documentation-document";
-import { contact } from "@/resources/content/shared/contact";
 import {
   DATA_SCHEMA_VERSION,
   euInteroperabilityQuestion,
