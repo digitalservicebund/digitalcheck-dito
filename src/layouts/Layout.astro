@@ -3,7 +3,6 @@ import Posthog from "@/components/global/Posthog.astro";
 import "@/styles/global.css";
 import Footer from "@/components/global/Footer.astro";
 import PageHeader from "@/components/global/PageHeader.astro";
-import { siteMeta } from "@/resources/content/shared/meta";
 import { isProduction } from "@/config/stage";
 import { isNoIndexPath } from "@/config/seo";
 import { withBase } from "@/utils/path";
@@ -26,9 +25,13 @@ interface Props {
   noFooter?: boolean;
 }
 
+const siteName = "Digitalcheck";
+const defaultDescription =
+  "Hier erfahren Sie als Legistin oder Legist, was Digitaltauglichkeit für Ihr Regelungsvorhaben bedeutet, wie Sie eine reibungslose Umsetzung des Vorhabens ermöglichen und welche Unterlagen Sie benötigen.";
+
 const {
   title,
-  description = siteMeta.description,
+  description = defaultDescription,
   noMenu,
   noFooter = false,
 } = Astro.props;
@@ -36,8 +39,8 @@ const {
 const noIndex = isNoIndexPath(Astro.url.pathname);
 
 const pageTitle = title
-  ? `${title} — ${siteMeta.siteName}`
-  : siteMeta.titleWithTagline;
+  ? `${title} — ${siteName}`
+  : `${siteName}: Digitaltaugliche Regelungen erarbeiten`;
 
 const canonicalUrl = Astro.url.href.replace(/\/$/, "");
 const ogImage = `${Astro.url.origin}${ogImagePath}`;
@@ -45,9 +48,9 @@ const ogImage = `${Astro.url.origin}${ogImagePath}`;
 const jsonLdMetadata = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  name: siteMeta.siteName,
-  alternateName: siteMeta.alternateName,
-  url: siteMeta.siteURL,
+  name: siteName,
+  alternateName: ["Digitalcheck des Bundes", "digitalcheck.gov.de"],
+  url: "https://digitalcheck.gov.de/",
 };
 
 const currentRoute = getRouteByPath(Astro.url.pathname);
@@ -72,7 +75,7 @@ const showSectionSidebar =
     <meta property="twitter:title" content={pageTitle} />
 
     <meta name="description" content={description} />
-    <meta property="og:site_name" content={siteMeta.siteName} />
+    <meta property="og:site_name" content={siteName} />
     <meta property="og:description" content={description} />
     <meta property="twitter:description" content={description} />
     <meta property="og:url" content={canonicalUrl} />
