@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { news } from "./das-ist-neu";
+import { changelogItems } from "./_changelog";
 
 function toEpoch(date: string): number {
   const [d, m, y] = date.split(".").map(Number);
@@ -8,7 +8,7 @@ function toEpoch(date: string): number {
 
 describe("das-ist-neu", () => {
   it("contains dated items in descending order", () => {
-    const dateStrings = news.items
+    const dateStrings = changelogItems
       .map((item) => item.badge?.text)
       .filter((text): text is string => text !== undefined);
 

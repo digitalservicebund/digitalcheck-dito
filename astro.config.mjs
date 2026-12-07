@@ -8,7 +8,6 @@ import { generateRoutes } from "astro-route-generator";
 import { defineConfig } from "astro/config";
 import process from "node:process";
 import Icons from "unplugin-icons/vite";
-import { isNoIndexPath } from "./src/config/seo.ts";
 import {
   ZFL_BASE_URL,
   ZFL_PATH_BEISPIELE,
@@ -17,7 +16,8 @@ import {
   ZFL_PATH_IT_SYSTEME,
   ZFL_PATH_TECHNISCHE_UMSETZBARKEIT,
   ZFL_PATH_VISUALISIERUNGEN,
-} from "./src/resources/constants.ts";
+} from "./src/config/constants.ts";
+import { isNoIndexPath } from "./src/config/seo.ts";
 
 const isPreview = process.env.PUBLIC_STAGE === "preview";
 const PREVIEW_BASE_PATH = process.env.PREVIEW_BASE_PATH;

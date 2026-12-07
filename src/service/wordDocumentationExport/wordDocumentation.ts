@@ -1,12 +1,13 @@
+import { contact } from "@/config/constants";
 import { templateDokumentationDerDigitaltauglichkeitInteroperabilitaet_docx } from "@/config/downloads";
 import type { Prinzip } from "@/content.config";
-import { documentationDocument } from "@/resources/content/documentation-document";
-import { contact } from "@/resources/content/shared/contact";
 import {
+  answerPlaceholder,
   DATA_SCHEMA_VERSION,
   euInteroperabilityQuestion,
   formatRating,
   interoperabilityRatingPlaceholder,
+  optionalAnswerPlaceholder,
   principleAnswerOptions,
   type DocumentationData,
 } from "@/service/wordDocumentationExport/documentationData.ts";
@@ -22,6 +23,8 @@ import fileSaver from "file-saver";
 import markdownBlocksToDocx from "./markdownBlocksToWord";
 
 const { saveAs } = fileSaver;
+
+const DOWNLOAD_FILE_NAME = "Dokumentation_der_Digitaltauglichkeit.docx";
 
 /** Fills the Word template with the answers (unless templateOnly) and downloads it */
 export async function downloadWordDocumentation(
@@ -40,7 +43,7 @@ export async function downloadWordDocumentation(
       prinzips,
       { templateOnly },
     );
-    saveAs(doc, documentationDocument.filename);
+    saveAs(doc, DOWNLOAD_FILE_NAME);
   } catch (e) {
     console.error(e);
   }
@@ -159,11 +162,10 @@ export const createDoc = async (
   });
 };
 
-const answerOrPlaceholder = (answer?: string) =>
-  answer || documentationDocument.placeholder;
+const answerOrPlaceholder = (answer?: string) => answer || answerPlaceholder;
 
 const answerOrPlaceholderOptional = (answer?: string) =>
-  answer || documentationDocument.placeholderOptional;
+  answer || optionalAnswerPlaceholder;
 
 // Builds all patches that are needed for the principles
 // - Title
@@ -210,7 +212,7 @@ export const buildPrinciplePatches = (
       [`PRINCIPLE_${prinzipIndex + 1}_ASPECTS`]: toParagraphPatch(
         hasPositivePrincipleAnswer
           ? aspectsContent.join(", ")
-          : documentationDocument.placeholderOptional,
+          : optionalAnswerPlaceholder,
       ),
       [`PRINCIPLE_${prinzipIndex + 1}_ASPECTS_AVAILABLE`]: toParagraphPatch(
         prinzip.Aspekte.map((aspekt) => aspekt.Kurzbezeichnung).join(", "),

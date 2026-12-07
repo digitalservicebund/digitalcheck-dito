@@ -1,6 +1,6 @@
 // @vitest-environment node
+import { contact } from "@/config/constants";
 import Index from "@/pages/assistent/vorpruefung/index.astro";
-import { contact } from "@/resources/content/shared/contact";
 import { renderToDOM } from "@/utils/testUtils";
 import type { BoundFunctions, queries } from "@testing-library/dom";
 import { within } from "@testing-library/dom";

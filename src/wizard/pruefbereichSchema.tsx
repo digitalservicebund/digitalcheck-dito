@@ -1,5 +1,5 @@
+import { contact } from "@/config/constants";
 import { showLaender } from "@/config/features";
-import { contact } from "@/resources/content/shared/contact";
 import type { ReactNode } from "react";
 import { z } from "zod";
 import type { ClearResult } from "./vorpruefungResult";

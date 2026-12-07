@@ -1,11 +1,10 @@
 import { assistent_vorpruefung_ergebnis } from "@/config/routes";
-import { preCheck } from "@/resources/content/vorpruefung";
-import { resultRows } from "@/wizard/vorpruefungResult";
+import { questionNames, resultRows } from "@/wizard/vorpruefungResult";
 import type { Page } from "@playwright/test";
 import { expect, test } from "@playwright/test";
 import { waitForHydration } from "./helpers";
 
-const { questions } = preCheck;
+const questions = questionNames.map((name) => resultRows[name].route);
 
 const emailContent = [
   "Das Vorhaben hat einen Digitalbezug.",

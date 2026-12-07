@@ -7,15 +7,15 @@ import {
   assistent_vorpruefung_ergebnis,
   prinzipien,
 } from "@/config/routes";
-import { preCheck } from "@/resources/content/vorpruefung";
+import { questionNames, resultRows } from "@/wizard/vorpruefungResult";
 import { clickNext, waitForHydration } from "../e2e/helpers";
 import { checkHeadingsForFlowContent } from "./utils.ts";
 
 // The vorpruefung sub-routes redirect to the first step (/assistent/vorpruefung/it-system)
 // when no answer data is stored, which causes the axe analysis to fail mid-navigation.
 // A separate test with automated interaction is added below
-const excludedRoutes = [
-  ...preCheck.questions.map((question) => question.path),
+const excludedRoutes: string[] = [
+  ...questionNames.map((name) => resultRows[name].route.path),
   assistent_vorpruefung_ergebnis.path,
 ];
 
@@ -68,7 +68,7 @@ test.describe("basic example a11y test", () => {
   });
 
   test("check a11y of vorpruefung question pages", async ({ page }) => {
-    const { questions } = preCheck;
+    const questions = questionNames.map((name) => resultRows[name].route);
 
     // Start at the first question — subsequent questions are only reachable
     // after answering the previous ones (otherwise the route redirects back).

@@ -1,4 +1,4 @@
-import { documentationDocument } from "@/resources/content/documentation-document";
+import { answerPlaceholder } from "@/service/wordDocumentationExport/documentationData";
 import { type Page, test } from "@playwright/test";
 
 import {
@@ -237,10 +237,10 @@ test("go to landing page and download empty document template", async ({
   );
   const expectedStrings = [
     "Titel Ihres Regelungsvorhabens",
-    documentationDocument.placeholder,
+    answerPlaceholder,
     "Auswirkungen auf Betroffene",
-    documentationDocument.placeholder,
-    documentationDocument.placeholder,
+    answerPlaceholder,
+    answerPlaceholder,
     "Digitale Angebote",
     "Ja, gänzlich oder teilweise | Nein | Nicht relevant",
   ].filter((value): value is string => !!value);

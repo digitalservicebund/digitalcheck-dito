@@ -1,6 +1,6 @@
 import prozessNationaleKontaktstelleImage from "@/assets/images/prozess-nationale-kontaktstelle.png";
+import { ZFL_BASE_URL } from "@/config/constants";
 import { interoperabel_angrenzendesEuRecht } from "@/config/routes";
-import { ZFL_BASE_URL } from "@/resources/constants";
 import { dedent } from "@/utils/dedentMultilineStrings";
 
 const IEA_LINK =

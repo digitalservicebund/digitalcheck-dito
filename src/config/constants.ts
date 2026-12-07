@@ -1,13 +1,13 @@
-export const PRINCIPLE_COLORS = {
-  1: { background: "bg-principle-1", border: "border-principle-1" },
-  2: { background: "bg-principle-2", border: "border-principle-2" },
-  3: { background: "bg-principle-3", border: "border-principle-3" },
-  4: { background: "bg-principle-4", border: "border-principle-4" },
-  5: { background: "bg-principle-5", border: "border-principle-5" },
-  6: { background: "bg-principle-6", border: "border-principle-6" },
-} as const;
-
-export type PrincipleNumber = keyof typeof PRINCIPLE_COLORS;
+export const contact = {
+  email: "kontakt@digitalcheck.gov.de",
+  interoperabilityEmail: "interoperabel@digitalcheck.gov.de",
+  nkrEmail: "poststelle@nkr.bund.de",
+  bmdsEmail: "SBII3@bmds.bund.de",
+  // Adds <wbr> after "@" and before each "." to allow clean line breaks
+  emailDisplayHtml: (email: string) => email.replace(/@|(?=\.)/g, "$&<wbr>"),
+  phoneDisplay: "0151 / 4076 7839",
+  phone: "tel:+4915140767839",
+};
 
 export const ZFL_BASE_URL = "https://zfl.bund.de";
 
@@ -17,7 +17,6 @@ export const ZFL_BASE_URL = "https://zfl.bund.de";
 export const ZFL_PATH_BEISPIELE = "/werkzeuge/digitaltauglichkeit/beispiele";
 export const ZFL_PATH_VISUALISIERUNGEN =
   "/werkzeuge/ressourcen/visualisierungen";
-export const ZFL_PATH_DIGITALTAUGLICHKEIT = "/werkzeuge/digitaltauglichkeit";
 export const ZFL_PATH_INTERVIEW_LEITFADEN =
   "/werkzeuge/ressourcen/interviewleitfaden";
 export const ZFL_PATH_IT_SYSTEME = "/werkzeuge/ressourcen/it-systeme";

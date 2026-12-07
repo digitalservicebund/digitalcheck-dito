@@ -1,10 +1,10 @@
 // @vitest-environment node
-import Index from "@/pages/index.astro";
 import {
   ZFL_BASE_URL,
   ZFL_PATH_RESSOURCEN,
   ZFL_PATH_SCHULUNGEN,
-} from "@/resources/constants";
+} from "@/config/constants";
+import Index from "@/pages/index.astro";
 import { renderToDOM } from "@/utils/testUtils";
 import type { BoundFunctions, queries } from "@testing-library/dom";
 import { within } from "@testing-library/dom";

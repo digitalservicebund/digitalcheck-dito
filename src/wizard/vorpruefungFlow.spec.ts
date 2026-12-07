@@ -1,15 +1,13 @@
-import { preCheck } from "@/resources/content/vorpruefung";
 import { createFlowSession } from "form-graph-engine";
 import { vorpruefungFlow } from "./vorpruefungFlow";
+import { questionNames, resultRows } from "./vorpruefungResult";
 import { vorpruefungFields } from "./vorpruefungSchema";
 
-const questionPaths = preCheck.questions.map((question) => question.path);
-const allYes = Object.fromEntries(
-  preCheck.questions.map((question) => [question.id, "yes"]),
-);
+const questionPaths = questionNames.map((name) => resultRows[name].route.path);
+const allYes = Object.fromEntries(questionNames.map((name) => [name, "yes"]));
 
 describe("vorpruefungFlow", () => {
-  it("matches the question order from the content, followed by the result page", () => {
+  it("asks the questions in the order of vorpruefungFields, followed by the result page", () => {
     const session = createFlowSession(vorpruefungFlow, allYes);
 
     expect(session.path).toEqual([
@@ -25,7 +23,7 @@ describe("vorpruefungFlow", () => {
     expect(session.isReachable("/assistent/vorpruefung/ergebnis")).toBe(true);
   });
 
-  it.each(preCheck.questions.map((question) => question.id))(
+  it.each(questionNames)(
     "blocks the result page while %s is unanswered",
     (questionId) => {
       const { [questionId]: _, ...answers } = allYes;
@@ -85,18 +83,12 @@ describe("vorpruefungFlow", () => {
     for (const path of questionPaths) {
       const pageSchema = vorpruefungFlow.getSchema(path);
       expect(pageSchema).toBeDefined();
-      for (const [name, fieldSchema] of Object.entries(pageSchema!.shape)) {
+      for (const [name, fieldSchema] of Object.entries(pageSchema.shape)) {
         expect(fieldSchema).toBe(
           vorpruefungFields[name as keyof typeof vorpruefungFields],
         );
       }
     }
-  });
-
-  it("has a field for every question of the content", () => {
-    expect(Object.keys(vorpruefungFields)).toEqual(
-      preCheck.questions.map((question) => question.id),
-    );
   });
 
   it("only accepts the defined answer options", () => {
