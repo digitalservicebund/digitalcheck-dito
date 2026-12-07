@@ -1,1 +1,0 @@
-export{t as default}from"./_WordDownloadButton.DeRZ6_1U.js";
