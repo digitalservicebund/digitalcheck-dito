@@ -4,7 +4,7 @@ import Hero from "@/components/Hero.astro";
 import Metadata from "./_Metadata.astro";
 import TimelineList from "@/components/TimelineList.astro";
 import RichText from "@/components/RichText.tsx";
-import { news } from "@/resources/content/das-ist-neu";
+import { changelogItems } from "./_changelog";
 import { contact } from "@/resources/content/shared/contact";
 import { mailto } from "@/utils/mailtoHelper";
 
@@ -15,11 +15,11 @@ export const frontmatter = {
 const PAGE_SIZE = 9;
 
 // Items are sorted newest first
-const lastUpdate = news.items.find((item) => item.badge)!.badge!.text;
+const lastUpdate = changelogItems.find((item) => item.badge)!.badge!.text;
 
 // Year markers get the index of the following entry, so they appear together with it
 let entryCount = 0;
-const items = news.items.map((item) => ({
+const items = changelogItems.map((item) => ({
   ...item,
   index: item.year ? entryCount : entryCount++,
 }));
