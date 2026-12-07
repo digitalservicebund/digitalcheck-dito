@@ -45,7 +45,7 @@ jobs:
         with:
           fetch-depth: 0 # Ensure Talisman can operate on a valid revision range
       - name: Detect secrets with Talisman in incoming commits
-        uses: digitalservicebund/talisman-secrets-scan-action@d6e690343b2689fc07688b7915bc42efc1b3f1fa
+        uses: digitalservicebund/talisman-secrets-scan-action@81cc5b6fcbfc8ceae7df356f18713315038fb6a2 # v1.2.0
 
   check-and-test:
     uses: ./.github/workflows/check-and-test.yml
