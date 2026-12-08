@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 # Screenshots of pages retired since a date into screenshots/retired/.
 #
-# Each commit since then that deleted or renamed files in src/pages or
+# Each commit since then that deleted or renamed page files in src/pages or
 # src/content is built from its parent (the last state with the old pages).
 # Pages missing from the next newer build and from today's build get captured.
 #
@@ -18,7 +18,14 @@ trap 'rm -rf "$work"; git worktree prune' EXIT
 PUBLIC_STAGE=production pnpm build
 newer="$root/dist"
 
-for sha in $(git log --since="$since" --diff-filter=DR --format=%h -- src/pages src/content); do
+# Page files only: images or _partials alone don't retire pages
+pages=(
+  ':(glob)src/pages/**/*.astro' ':(glob)src/pages/**/*.md' ':(glob)src/pages/**/*.mdx'
+  ':(glob)src/content/**/*.md' ':(glob)src/content/**/*.mdx'
+  ':(glob,exclude)**/_*/**' ':(glob,exclude)**/_*'
+)
+
+for sha in $(git log --since="$since" --diff-filter=DR --format=%h -- "${pages[@]}"); do
   dir="$work/$sha"
   git worktree add --detach "$dir" "$sha^"
   if ! compgen -G "$dir/astro.config.*" >/dev/null; then

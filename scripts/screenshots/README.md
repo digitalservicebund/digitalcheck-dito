@@ -5,7 +5,7 @@ Full-page screenshots (desktop and mobile) of all pages, e.g. for the yearly doc
 - **Published pages:** `pnpm screenshots` builds production and captures every page of the build, including dynamic routes.
   Files: `[path]-screenshot-[year].png` and `[path]-screenshot-mobile-[year].png`
 - **Retired pages:** `pnpm screenshots:retired [since]` (e.g. `2026-10-01`) captures pages removed since a date (default: January 1 of this year) into `screenshots/retired/`.
-  For every commit that deleted or renamed files in `src/pages` or `src/content`, it builds the state before that commit in a temporary git worktree.
+  For every commit that deleted or renamed page files (`.astro`, `.md`, `.mdx`) in `src/pages` or `src/content`, it builds the state before that commit in a temporary git worktree.
 
 ## Limitations
 
