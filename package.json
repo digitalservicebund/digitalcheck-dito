@@ -21,6 +21,8 @@
     "lint:fix": "eslint --cache --fix",
     "preinstall": "echo 'Please disable script execution for security reasons: pnpm install --ignore-scripts' && exit 1",
     "preview": "astro preview",
+    "screenshots": "PUBLIC_STAGE=production pnpm build && playwright test --config=scripts/screenshots/playwright.config.ts",
+    "screenshots:retired": "scripts/screenshots/retired.sh",
     "test": "vitest run",
     "test:a11y": "playwright test tests/a11y --config=tests/playwright.config.ts --project=\"Desktop Chrome\"",
     "test:a11y-nightly": "playwright test tests/a11y --config=tests/playwright-nightly.config.ts",

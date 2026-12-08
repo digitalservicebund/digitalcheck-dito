@@ -107,6 +107,10 @@ pnpm test -- -u
 
 For more details, see the [Vitest Snapshot documentation](https://vitest.dev/guide/snapshot.html#updating-snapshots).
 
+### Page Screenshots
+
+For documentation, `pnpm screenshots` captures all published pages and `pnpm screenshots:retired` the removed ones (see [scripts/screenshots](./scripts/screenshots/README.md)).
+
 ### Code Quality (Linting & Formatting)
 
 The project uses [ESLint](https://eslint.org/docs/latest/) for linting and [Prettier](https://prettier.io/docs/en/) for formatting. It's recommended to set up the [Git Hooks](#2-git-hooks) to automate this process.

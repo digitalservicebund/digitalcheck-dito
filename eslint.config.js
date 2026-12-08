@@ -55,7 +55,11 @@ export default defineConfig(
   },
   // React & Typescript
   {
-    files: ["src/**/*.{ts,tsx}", "tests/**/*.{ts,tsx}"],
+    files: [
+      "src/**/*.{ts,tsx}",
+      "tests/**/*.{ts,tsx}",
+      "scripts/screenshots/*.ts",
+    ],
     extends: [
       eslint.configs.recommended,
       tseslint.configs.recommendedTypeChecked,

@@ -161,6 +161,9 @@ lefthook-local.yml
 # Playwright snapshot testing
 *-snapshots/
 
+# Output of `pnpm screenshots`
+/screenshots/
+
 # Astro
 .astro
 
