@@ -4,6 +4,7 @@
 
 - 2024-08-30: Accepted
 - 2025-03-20: Updated (see final section)
+- 2026-12-07: Superseded by [ADR 30](./0030-use-form-graph-engine.md)
 
 ## Context
 
