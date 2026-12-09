@@ -7,7 +7,7 @@ import ResultTable from "./_ResultTable";
 const store = wizardStores.vorpruefung;
 
 const getRow = (title: string) =>
-  screen.getByRole("rowheader", { name: title }).closest("tr")!;
+  screen.getByRole("row", { name: new RegExp(`^${title} `) });
 
 describe("ResultTable", () => {
   beforeEach(() => {

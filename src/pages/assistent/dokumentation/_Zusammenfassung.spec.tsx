@@ -15,12 +15,7 @@ const prinzipien: PrinzipSummary[] = [
   },
 ];
 
-const getSummary = (title: string) =>
-  within(
-    screen
-      .getByRole("heading", { name: new RegExp(`${title}$`) })
-      .closest<HTMLElement>(".kern-summary")!,
-  );
+const getSummary = (name: string) => screen.getByRole("group", { name });
 
 describe("Zusammenfassung", () => {
   beforeEach(() => {
@@ -37,12 +32,12 @@ describe("Zusammenfassung", () => {
     render(<Zusammenfassung prinzipien={prinzipien} />);
 
     expect(
-      getSummary("Informationen zum Regelungsvorhaben").getByText(
+      within(getSummary("Informationen zum Regelungsvorhaben")).getByText(
         "Beispielvorhaben",
       ),
     ).toBeVisible();
-    const prinzip = getSummary(
-      "Prinzip 1: Digitale Angebote für alle nutzbar gestalten",
+    const prinzip = within(
+      getSummary("Prinzip 1: Digitale Angebote für alle nutzbar gestalten"),
     );
     expect(prinzip.getByText("Ja, gänzlich oder teilweise")).toBeVisible();
     expect(prinzip.getByText("Digitale Kommunikation")).toBeVisible();
@@ -54,12 +49,12 @@ describe("Zusammenfassung", () => {
     render(<Zusammenfassung prinzipien={prinzipien} />);
 
     expect(
-      getSummary("Beteiligungsformate").getByText(
+      within(getSummary("Beteiligungsformate")).getByText(
         "Sie haben diesen Punkt noch nicht bearbeitet.",
       ),
     ).toBeVisible();
-    const prinzip = getSummary(
-      "Prinzip 1: Digitale Angebote für alle nutzbar gestalten",
+    const prinzip = within(
+      getSummary("Prinzip 1: Digitale Angebote für alle nutzbar gestalten"),
     );
     expect(prinzip.getByText("Nein")).toBeVisible();
     // Schwerpunkte are only asked for "yes"
@@ -103,7 +98,7 @@ describe("Zusammenfassung", () => {
     });
     render(<Zusammenfassung prinzipien={prinzipien} />);
 
-    const anforderungen = getSummary("Verbindliche Anforderungen");
+    const anforderungen = within(getSummary("Verbindliche Anforderungen"));
     expect(anforderungen.getByText("Übermittlung an Behörde")).toBeVisible();
     expect(anforderungen.getByText("Gesundheit")).toBeVisible();
     expect(anforderungen.getAllByText("Rechtsgrundlage")).toHaveLength(1);

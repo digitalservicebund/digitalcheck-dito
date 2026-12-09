@@ -22,7 +22,7 @@ import {
 } from "@/wizard/dokumentationSchema";
 import { wizardStores } from "@/wizard/stores";
 import { useStore } from "@nanostores/react";
-import { Fragment, type ReactNode } from "react";
+import { Fragment, useId, type ReactNode } from "react";
 
 /** Content of a Prinzip, passed from the page as islands can't read collections */
 export type PrinzipSummary = {
@@ -127,12 +127,13 @@ function Summary({
   children?: ReactNode;
 }>) {
   const isStarted = entries.some((entry) => entry && entry[1] !== undefined);
+  const titleId = useId();
   return (
-    <div className="kern-summary">
+    <div className="kern-summary" role="group" aria-labelledby={titleId}>
       <div className={number ? "kern-summary__header" : "sr-only"}>
         <h3 className="kern-title kern-title--small kern-summary__title-wrapper">
           {number && <span className="kern-number">{number}</span>}
-          <span>{title}</span>
+          <span id={titleId}>{title}</span>
         </h3>
       </div>
       <div className="kern-summary__body">
