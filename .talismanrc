@@ -6,10 +6,6 @@ fileignoreconfig:
   - filename: .github/workflows/scan.yml
     allowed_patterns:
       - TRIVY_PASSWORD
-  - filename: .env.example
-    ignore_detectors: [filename]
-  - filename: .env.test
-    ignore_detectors: [filename]
   - filename: src/env.d.ts
     ignore_detectors: [filename]
   - filename: src/config/posthog.ts
@@ -63,7 +59,6 @@ allowed_patterns:
   - getSelectedIndexByKey
   - https://ec.europa.eu/.* # URL misidentified as secret pattern
   - posthogKey
-  - POSTHOG_KEY
   - firstKey
   - tabKey
   - btnKey

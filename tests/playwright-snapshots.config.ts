@@ -1,16 +1,11 @@
 import type { PlaywrightTestConfig } from "@playwright/test";
 import { devices } from "@playwright/test";
-import dotenv from "dotenv";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import configDefault from "./playwright.config";
 
 // Get the directory name of the current module
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
-dotenv.config({
-  path: path.resolve(__dirname, "../", ".env.test"),
-  quiet: true,
-});
 
 // use larger viewports for snapshot tests
 const desktopViewport = { width: 1200, height: 1500 };
