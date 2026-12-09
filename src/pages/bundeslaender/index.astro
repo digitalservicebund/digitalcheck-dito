@@ -4,8 +4,10 @@ import { Image } from "astro:assets";
 import TimelineList from "@/components/TimelineList.astro";
 import KernCard from "@/components/KernCard.astro";
 import { contact } from "@/config/constants";
-import { withBase } from "@/utils/path";
-import { leitfadenDigitalcheckBundeslandNov2026_pdf } from "@/config/downloads";
+import {
+  leitfadenDigitalcheckBundeslandNov2026_pdf,
+  bundeslaenderinfopageDez26_pdf,
+} from "@/config/downloads";
 import leitfadenImg from "./_leitfaden.png";
 import angebotImg from "./_assets/angebot.png";
 
@@ -275,11 +277,7 @@ export const frontmatter = {
       <a href={`mailto:${contact.bmdsEmail}`}>{contact.bmdsEmail}</a>.
     </p>
     <br />
-    <a
-      href={withBase("/documents/BundeslaenderInfoPage.pdf")}
-      download
-      class="kern-link"
-    >
+    <a href={bundeslaenderinfopageDez26_pdf.path} download class="kern-link">
       <span
         class="kern-icon kern-icon--download kern-icon--default"
         aria-hidden="true"

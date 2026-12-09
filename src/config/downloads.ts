@@ -8,8 +8,8 @@ export const anleitungFlussdiagrammErstellen_pptx: DownloadRoute = {
   path: "/documents/Anleitung_Flussdiagramm_erstellen.pptx",
 } as const;
 
-export const bundeslaenderinfopage_pdf: DownloadRoute = {
-  path: "/documents/BundeslaenderInfoPage.pdf",
+export const bundeslaenderinfopageDez26_pdf: DownloadRoute = {
+  path: "/documents/BundeslaenderInfoPage_Dez26.pdf",
 } as const;
 
 export const digitalcheckBegleitendeDokumentation_pdf: DownloadRoute = {
