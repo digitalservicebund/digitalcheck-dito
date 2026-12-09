@@ -2,7 +2,7 @@
 import { interoperabel_loesungen_dcatAp } from "@/config/routes";
 import Layout from "@/layouts/Layout.astro";
 import Hero from "@/components/Hero.astro";
-import { InteroperableSolutionBanner } from "@/components/InteroperableSolutionBanner.tsx";
+import InteroperableSolutionBanner from "@/components/InteroperableSolutionBanner.astro";
 import RichText from "@/components/RichText";
 import TimelineList from "@/components/TimelineList.astro";
 import TocContainer from "@/components/TocContainer.astro";
@@ -26,7 +26,7 @@ const stepClasses =
       </Hero>
     </div>
 
-    <InteroperableSolutionBanner client:load />
+    <InteroperableSolutionBanner />
 
     <TocContainer>
       <section class="breakout space-y-32 bg-kern-darkblue-025">
