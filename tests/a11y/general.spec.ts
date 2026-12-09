@@ -19,6 +19,7 @@ const excludedRoutes: string[] = [
   assistent_vorpruefung_ergebnis.path,
 ];
 
+/* eslint playwright/expect-expect: ["warn", { assertFunctionNames: ["checkPage"] }] */
 async function checkPage(page: Page) {
   await waitForHydration(page);
   const accessibilityResults = await new AxeBuilder({ page }).analyze();
