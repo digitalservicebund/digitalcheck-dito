@@ -25,9 +25,6 @@ importers:
       '@astrojs/sitemap':
         specifier: ^3.7.7
         version: 3.7.7
-      '@digitalservicebund/icons':
-        specifier: ^2.1.0
-        version: 2.1.0
       '@iconify-json/ic':
         specifier: ^1.2.4
         version: 1.2.4
@@ -557,10 +554,6 @@ packages:
   '@conventional-changelog/template@1.4.1':
     resolution: {integrity: sha512-mHyyEL0eIEqJ6+aF24+AdZRo4bu4W5GdUiCiCx5X7kfDY51ye8GQJ264uOINObrRSKxtSRCOWPpl9hbOy4UzxQ==}
     engines: {node: '>=22'}
-
-  '@digitalservicebund/icons@2.1.0':
-    resolution: {integrity: sha512-YuKVA1ZFXr5iK2HRXiqTn/4XtPVTchz5QplMip1J3opLqNEoHwIn5Vz/1mqLYjDAdd2hZjOROBBimJcXI1/VLQ==}
-    engines: {node: '>=18'}
 
   '@dual-bundle/import-meta-resolve@4.2.1':
     resolution: {integrity: sha512-id+7YRUgoUX6CgV0DtuhirQWodeeA7Lf4i2x71JS/vtA5pRb/hIGWlw+G6MeXvsM+MXrz0VAydTGElX1rAfgPg==}
@@ -4990,8 +4983,6 @@ snapshots:
       picocolors: 1.1.1
 
   '@conventional-changelog/template@1.4.1': {}
-
-  '@digitalservicebund/icons@2.1.0': {}
 
   '@dual-bundle/import-meta-resolve@4.2.1': {}
 

@@ -141,19 +141,6 @@ export default defineConfig(
         "warn",
         { argsIgnorePattern: "^_", varsIgnorePattern: "^_" },
       ],
-      "no-restricted-imports": [
-        "error",
-        {
-          paths: [
-            {
-              name: "@digitalservicebund/icons/index",
-              message:
-                "Import from '@digitalservicebund/icons' (package root) to prevent all icons from being bundled in dev mode.",
-            },
-          ],
-          patterns: ["@digitalservicebund/icons/index.*"],
-        },
-      ],
       quotes: ["error", "double", { avoidEscape: true }],
 
       // Astro virtual modules (e.g. astro:middleware, astro:content) are
