@@ -1,1 +1,0 @@
-import{A as e,n as t}from"./stores.B72nKyNg.js";var{$isReachable:n,$resumePath:r}=t.vorpruefung;n.subscribe(t=>{t(e.path)||globalThis.location.replace(r.get())});
