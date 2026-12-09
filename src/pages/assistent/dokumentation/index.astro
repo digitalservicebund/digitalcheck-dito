@@ -1,4 +1,5 @@
 ---
+import KernAccordion from "@/components/KernAccordion.astro";
 import Hero from "@/components/Hero.astro";
 import WizardStartActions from "@/components/wizard/WizardStartActions.astro";
 import Layout from "@/layouts/Layout.astro";
@@ -143,45 +144,35 @@ const faqItems = [
       <h2>Häufige Fragen</h2>
       <div>
         {faqItems.map((item) => (
-          <details class="kern-accordion">
-            <summary class="kern-accordion__header">
-              <span class="kern-title">{item.question}</span>
-            </summary>
-            <div class="kern-accordion__body space-y-16">
+          <KernAccordion title={item.question}>
+            <div class="space-y-16">
               {(Array.isArray(item.answer) ? item.answer : [item.answer]).map(
                 (paragraph) => (
                   <p class="kern-body">{paragraph}</p>
                 ),
               )}
             </div>
-          </details>
+          </KernAccordion>
         ))}
-        <details class="kern-accordion">
-          <summary class="kern-accordion__header">
-            <span class="kern-title">
-              Wie lange werden meine Eingaben gespeichert?
-            </span>
-          </summary>
-          <div class="kern-accordion__body">
-            <p class="kern-body">
-              Ihre eingegebenen Daten werden <b>unbegrenzt lange</b> in der
-              Sitzung gespeichert, bis
-            </p>
-            <ol class="kern-body list-[lower-alpha]">
-              <li>Sie eine neue Dokumentation starten oder</li>
-              <li>
-                Ihr SINA-Rechner die Browserdaten löscht (falls das bei Ihnen
-                voreingestellt ist)
-              </li>
-            </ol>
-            <p>
-              <b>Bitte beachten Sie:</b> Es ist jeweils nur die Bearbeitung
-              einer Dokumentation möglich. Sie können den Vorgang unterbrechen
-              und später fortsetzen. Der aktuelle Stand bleibt auch nach
-              Schließen des Fensters erhalten.
-            </p>
-          </div>
-        </details>
+        <KernAccordion title="Wie lange werden meine Eingaben gespeichert?">
+          <p class="kern-body">
+            Ihre eingegebenen Daten werden <b>unbegrenzt lange</b> in der
+            Sitzung gespeichert, bis
+          </p>
+          <ol class="kern-body list-[lower-alpha]">
+            <li>Sie eine neue Dokumentation starten oder</li>
+            <li>
+              Ihr SINA-Rechner die Browserdaten löscht (falls das bei Ihnen
+              voreingestellt ist)
+            </li>
+          </ol>
+          <p>
+            <b>Bitte beachten Sie:</b> Es ist jeweils nur die Bearbeitung einer
+            Dokumentation möglich. Sie können den Vorgang unterbrechen und
+            später fortsetzen. Der aktuelle Stand bleibt auch nach Schließen des
+            Fensters erhalten.
+          </p>
+        </KernAccordion>
       </div>
     </section>
     <SupportSection />

@@ -1,4 +1,5 @@
 ---
+import KernAccordion from "@/components/KernAccordion.astro";
 import HelpButton from "@/components/HelpButton.astro";
 import HelpSection from "@/components/HelpSection.astro";
 import KernBadge from "@/components/KernBadge.astro";
@@ -116,14 +117,9 @@ const schwerpunkteOptions = prinzip.Aspekte.map((aspekt) => ({
     </p>
     <div>
       {prinzip.Aspekte.map((aspekt) => (
-        <details class="kern-accordion">
-          <summary class="kern-accordion__header">
-            <span class="kern-title">{aspekt.Kurzbezeichnung}</span>
-          </summary>
-          <div class="kern-accordion__body">
-            <RichText className="kern-body" markdown={aspekt.Text} />
-          </div>
-        </details>
+        <KernAccordion title={aspekt.Kurzbezeichnung}>
+          <RichText className="kern-body" markdown={aspekt.Text} />
+        </KernAccordion>
       ))}
     </div>
   </HelpSection>

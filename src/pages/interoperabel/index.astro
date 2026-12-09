@@ -1,4 +1,5 @@
 ---
+import KernAccordion from "@/components/KernAccordion.astro";
 import { Image } from "astro:assets";
 import {
   interoperabel_nationaleKontaktstelle,
@@ -146,16 +147,10 @@ const dimensions = [
           </ul>
         </div>
         <div>
-          <details class="kern-accordion">
-            <summary class="kern-accordion__header">
-              <span class="kern-title">
-                Was ist eine verbindliche Anforderung?
-              </span>
-            </summary>
-            <div class="kern-accordion__body">
-              <RichText
-                className="kern-body"
-                markdown={dedent`
+          <KernAccordion title="Was ist eine verbindliche Anforderung?">
+            <RichText
+              className="kern-body"
+              markdown={dedent`
                   Eine verbindliche Anforderung ist eine verpflichtende Regel. Das kann z.B. eine Definition, ein Standard, eine Richtlinie, ein Verbot oder eine Beschränkung sein. Eine exakte Definition finden Sie in der [Verordnung in der Präambel, Erwägungsgrund 18](https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R0903).
 
                   Falls sich eine Berichtspflicht an die Europäische Kommission ergibt, dann unterstützt Sie das Digitalcheck-Team dabei, die Interoperabilitätsbewertung durchzuführen, sie zu dokumentieren und den Bericht einzureichen.
@@ -166,29 +161,20 @@ const dimensions = [
 
                   [Interoperable Europe Portal - FAQs](https://interoperable-europe.ec.europa.eu/interoperable-europe/faqs)
                 `}
-              />
-            </div>
-          </details>
-          <details class="kern-accordion">
-            <summary class="kern-accordion__header">
-              <span class="kern-title">
-                Was passiert mit der Interoperabilitäts-Bewertung?
-              </span>
-            </summary>
-            <div class="kern-accordion__body">
-              <p class="kern-body">
-                Die Inhalte der Interoperabilitäts-Bewertung werden auf dem{" "}
-                <a href="https://interoperable-europe.ec.europa.eu/collection/assessments/report/repository">
-                  Interoperable-Europe-Portal
-                </a>{" "}
-                in maschinenlesbarem Format veröffentlicht. Damit wird Ihr
-                Vorgehen transparent für andere Mitgliedstaaten und Sie tragen
-                dazu bei, dass andere öffentliche Stellen oder Einrichtungen der
-                Union sich in Bezug auf Interoperabilität daran ausrichten
-                können.
-              </p>
-            </div>
-          </details>
+            />
+          </KernAccordion>
+          <KernAccordion title="Was passiert mit der Interoperabilitäts-Bewertung?">
+            <p class="kern-body">
+              Die Inhalte der Interoperabilitäts-Bewertung werden auf dem{" "}
+              <a href="https://interoperable-europe.ec.europa.eu/collection/assessments/report/repository">
+                Interoperable-Europe-Portal
+              </a>{" "}
+              in maschinenlesbarem Format veröffentlicht. Damit wird Ihr
+              Vorgehen transparent für andere Mitgliedstaaten und Sie tragen
+              dazu bei, dass andere öffentliche Stellen oder Einrichtungen der
+              Union sich in Bezug auf Interoperabilität daran ausrichten können.
+            </p>
+          </KernAccordion>
         </div>
       </div>
 

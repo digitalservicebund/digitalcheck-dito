@@ -1,4 +1,5 @@
 ---
+import KernAccordion from "@/components/KernAccordion.astro";
 import Hero from "@/components/Hero.astro";
 import WizardStartActions from "@/components/wizard/WizardStartActions.astro";
 import { interoperabel } from "@/config/routes";
@@ -153,11 +154,8 @@ const faqItems: {
       <h2>Häufige Fragen</h2>
       <div>
         {faqItems.map((item) => (
-          <details class="kern-accordion">
-            <summary class="kern-accordion__header">
-              <span class="kern-title">{item.question}</span>
-            </summary>
-            <div class="kern-accordion__body space-y-16">
+          <KernAccordion title={item.question}>
+            <div class="space-y-16">
               {(Array.isArray(item.answer)
                 ? item.answer
                 : [{ text: item.answer }]
@@ -168,7 +166,7 @@ const faqItems: {
                 </p>
               ))}
             </div>
-          </details>
+          </KernAccordion>
         ))}
       </div>
     </section>

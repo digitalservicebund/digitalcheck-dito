@@ -2,26 +2,25 @@
 import type { HTMLAttributes } from "astro/types";
 
 /**
- * KERN accordion with `header` and `body` slots. Accepts `details` attributes like `open`.
+ * KERN accordion. Accepts `details` attributes like `open`.
  *
  * @example
- * <KernAccordion open>
- *   <span slot="header">Überschrift</span>
- *   <p slot="body">Inhalt.</p>
+ * <KernAccordion title="Überschrift" open>
+ *   <p>Inhalt.</p>
  * </KernAccordion>
  */
-type Props = HTMLAttributes<"details">;
+interface Props extends HTMLAttributes<"details"> {
+  title: string;
+}
 
-const { class: className, ...attrs } = Astro.props;
+const { title, class: className, ...attrs } = Astro.props;
 ---
 
 <details class:list={["kern-accordion", className]} {...attrs}>
   <summary class="kern-accordion__header">
-    <span class="kern-title">
-      <slot name="header" />
-    </span>
+    <span class="kern-title">{title}</span>
   </summary>
   <section class="kern-accordion__body">
-    <slot name="body" />
+    <slot />
   </section>
 </details>

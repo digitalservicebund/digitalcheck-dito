@@ -4,6 +4,7 @@ import RouteTabs from "@/components/tabs/RouteTabs.astro";
 import Tabs from "@/components/tabs/Tabs.astro";
 import Hero from "@/components/Hero.astro";
 import Announcement from "@/components/Announcement.astro";
+import KernAccordion from "@/components/KernAccordion.astro";
 import { withBase } from "@/utils/path";
 
 export const frontmatter = {
@@ -100,6 +101,32 @@ export const frontmatter = {
           ]}
           look="chips"
         />
+      </section>
+
+      <h2>KernAccordion</h2>
+      <section>
+        <h3>Gruppe</h3>
+        <div>
+          <KernAccordion title="Überschrift 1">
+            <p>Inhalt des Akkordeons. Er wird als Kind-Element übergeben.</p>
+          </KernAccordion>
+          <KernAccordion title="Überschrift 2">
+            <div class="space-y-8">
+              <b>Zwischenüberschrift:</b>
+              <ul>
+                <li>Erster Listenpunkt</li>
+                <li>Zweiter Listenpunkt</li>
+              </ul>
+            </div>
+          </KernAccordion>
+        </div>
+      </section>
+
+      <section>
+        <h3>Geöffnet (open)</h3>
+        <KernAccordion title="Geöffnet" open>
+          <p>Das Akkordeon ist beim Laden geöffnet.</p>
+        </KernAccordion>
       </section>
     </div>
   </main>

@@ -1,4 +1,5 @@
 ---
+import KernAccordion from "@/components/KernAccordion.astro";
 import { interoperabel_loesungen_dcatAp } from "@/config/routes";
 import Layout from "@/layouts/Layout.astro";
 import Hero from "@/components/Hero.astro";
@@ -158,36 +159,30 @@ const stepClasses =
           </p>
         </div>
 
-        <details class="kern-accordion">
-          <summary class="kern-accordion__header">
-            <span class="kern-title">Wann ist eine Ausnahme zulässig?</span>
-          </summary>
-          <div class="kern-accordion__body">
-            <p class="kern-body">
-              Der Interoperable Europe Act (IEA) sieht vor, dass die Nutzung von
-              Standards wie DCAT-AP in begründeten Fällen abgelehnt werden kann.
-              Prüfen Sie folgende Punkte:
-            </p>
-            <ul class="kern-body">
-              <li>
-                <strong>Sicherheit & Geheimhaltung:</strong> Enthält die
-                Beschreibung des Datensatzes (die „Katalogkarte“) Informationen,
-                die aus Gründen der öffentlichen Sicherheit oder des
-                Datenschutzes nicht veröffentlicht werden dürfen?
-              </li>
-              <li>
-                <strong>Rechte Dritter:</strong> Verhindern bestehende Lizenzen
-                oder Urheberrechte Dritter die Nutzung dieses offenen Standards?
-              </li>
-              <li>
-                <strong>Unverhältnismäßigkeit:</strong> Übersteigt der Aufwand
-                für die Umstellung eines bestehenden, isolierten Systems den
-                Nutzen für den grenzüberschreitenden digitalen Binnenmarkt
-                deutlich?
-              </li>
-            </ul>
-          </div>
-        </details>
+        <KernAccordion title="Wann ist eine Ausnahme zulässig?">
+          <p class="kern-body">
+            Der Interoperable Europe Act (IEA) sieht vor, dass die Nutzung von
+            Standards wie DCAT-AP in begründeten Fällen abgelehnt werden kann.
+            Prüfen Sie folgende Punkte:
+          </p>
+          <ul class="kern-body">
+            <li>
+              <strong>Sicherheit & Geheimhaltung:</strong> Enthält die
+              Beschreibung des Datensatzes (die „Katalogkarte“) Informationen,
+              die aus Gründen der öffentlichen Sicherheit oder des Datenschutzes
+              nicht veröffentlicht werden dürfen?
+            </li>
+            <li>
+              <strong>Rechte Dritter:</strong> Verhindern bestehende Lizenzen
+              oder Urheberrechte Dritter die Nutzung dieses offenen Standards?
+            </li>
+            <li>
+              <strong>Unverhältnismäßigkeit:</strong> Übersteigt der Aufwand für
+              die Umstellung eines bestehenden, isolierten Systems den Nutzen
+              für den grenzüberschreitenden digitalen Binnenmarkt deutlich?
+            </li>
+          </ul>
+        </KernAccordion>
 
         <div data-toc-ignore>
           <TimelineList>
@@ -252,16 +247,10 @@ const stepClasses =
           </p>
         </div>
         <div>
-          <details class="kern-accordion">
-            <summary class="kern-accordion__header">
-              <span class="kern-title">
-                Open-Data-Gesetz & Datennutzungsgesetz (DNG)
-              </span>
-            </summary>
-            <div class="kern-accordion__body">
-              <RichText
-                className="kern-body"
-                markdown={dedent`
+          <KernAccordion title="Open-Data-Gesetz & Datennutzungsgesetz (DNG)">
+            <RichText
+              className="kern-body"
+              markdown={dedent`
                   Mit der Umsetzung der EU-Richtlinie über offene Daten (2019/1024) wurde
                   in Deutschland das Datennutzungsgesetz (DNG) geschaffen. Dieses
                   verpflichtet die Verwaltung, hochwertige Datensätze (High-Value
@@ -297,19 +286,12 @@ const stepClasses =
                   Forschende hochwertige Verwaltungsdaten über Fach- und Ländergrenzen
                   hinweg effizient identifizieren, automatisiert zusammenführen und als
                   verlässliche Basis nachnutzen.`}
-              />
-            </div>
-          </details>
-          <details class="kern-accordion">
-            <summary class="kern-accordion__header">
-              <span class="kern-title">
-                Die INSPIRE-Richtlinie (Geodateninfrastruktur in Europa)
-              </span>
-            </summary>
-            <div class="kern-accordion__body">
-              <RichText
-                className="kern-body"
-                markdown={dedent`
+            />
+          </KernAccordion>
+          <KernAccordion title="Die INSPIRE-Richtlinie (Geodateninfrastruktur in Europa)">
+            <RichText
+              className="kern-body"
+              markdown={dedent`
                   Ein Meilenstein der rechtlich verankerten Interoperabilität. Die Richtlinie verpflichtete die
                   Mitgliedstaaten, Geodaten (z. B. zu Schutzgebieten oder Gewässernetzen) interoperabel
                   bereitzustellen.
@@ -327,9 +309,8 @@ const stepClasses =
                   - **Bürgerinnen und Bürgern:** Sie können sich grenzübergreifend über Umweltbelastungen informieren.
                   - **Legistinnen und Legisten & Politik:** Sie erhalten eine verlässliche Datenbasis für grenzüberschreitende Infrastrukturprojekte und Klimaschutzmaßnahmen.
                 `}
-              />
-            </div>
-          </details>
+            />
+          </KernAccordion>
         </div>
       </section>
 

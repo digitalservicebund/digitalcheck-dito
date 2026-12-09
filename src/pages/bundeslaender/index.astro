@@ -1,4 +1,5 @@
 ---
+import KernAccordion from "@/components/KernAccordion.astro";
 import LaenderLayout from "@/layouts/LaenderLayout.astro";
 import { Image } from "astro:assets";
 import TimelineList from "@/components/TimelineList.astro";
@@ -90,93 +91,57 @@ export const frontmatter = {
   <section>
     <h2>Vorteile der Kooperation auf einen Blick</h2>
     <div class="kern-accordion-group">
-      <details class="kern-accordion">
-        <summary class="kern-accordion__header">
-          <span class="kern-title">
-            Gemeinsamer Standard und Nachnutzung erprobter Prozesse
-          </span>
-        </summary>
-        <section class="kern-accordion__body">
-          <p class="kern-body">
-            Als methodische Prozessbegleitung sichert der Digitalcheck auf
-            Bundesebene die Digitaltauglichkeit von Regelungsvorhaben.
-            Bundesländer können diesen bewährten Prozess für ihre
-            Regelungsvorhaben auf Landesebene nutzen, statt ihn selbst neu zu
-            entwickeln. Der Bund stellt dafür seine digitale Infrastruktur auf
-            digitalcheck.gov.de zur Verfügung.
-          </p>
-        </section>
-      </details>
-      <details class="kern-accordion">
-        <summary class="kern-accordion__header">
-          <span class="kern-title">
-            Eigener Auftritt auf digitalcheck.gov.de
-          </span>
-        </summary>
-        <section class="kern-accordion__body">
-          <p class="kern-body">
-            Sie erhalten eine eigene Unterseite auf digitalcheck.gov.de. Die
-            Inhalte der Seite werden individuell auf den Digitalcheck Ihres
-            Landes zugeschnitten, etwa durch die Hinterlegung der zuständigen
-            Prüfstelle. Das Digitalcheck Team des Bundes begleitet Sie bei
-            diesem Prozess.
-          </p>
-        </section>
-      </details>
-      <details class="kern-accordion">
-        <summary class="kern-accordion__header">
-          <span class="kern-title">
-            Umfangreiche Arbeitshilfen und Werkzeuge für Regelungsvorhaben
-          </span>
-        </summary>
-        <section class="kern-accordion__body">
-          <p class="kern-body">
-            Auf digitalcheck.gov.de sowie beim Zentrum für Legistik stehen
-            Legistinnen und Legisten{" "}
-            <a href="https://zfl.bund.de/werkzeuge/ressourcen" target="_blank">
-              Werkzeuge
-            </a>{" "}
-            und Vorlagen für die Erarbeitung von digitaltauglichen und
-            praxisnahen Regelungen zur Verfügung. Vom Bund erprobte
-            Vorgehensweisen und Best Practices wie die{" "}
-            <a href="https://zfl.bund.de/begleitungen" target="_blank">
-              Regelungsbegleitung
-            </a>{" "}
-            oder Schulungsformate können von den Ländern übernommen und als
-            Grundlage für eigene Prozesse genutzt werden.
-          </p>
-        </section>
-      </details>
-      <details class="kern-accordion">
-        <summary class="kern-accordion__header">
-          <span class="kern-title">
-            Unterstützung bei der Erfüllung der EU-Interoperabilitätsverordnung
-          </span>
-        </summary>
-        <section class="kern-accordion__body">
-          <p class="kern-body">
-            Der Digitalcheck integriert die Anforderungen der
-            EU-Interoperabilitätsverordnung und stellt Legistinnen und Legisten
-            gezielte Arbeitshilfen zur Verfügung, um Regelungen so zu schreiben,
-            dass sie Grundlage für gut funktionierende, grenzüberschreitende
-            Verwaltungsleistungen sind.
-          </p>
-        </section>
-      </details>
-      <details class="kern-accordion">
-        <summary class="kern-accordion__header">
-          <span class="kern-title">
-            Keine eigenen Entwicklungsaufwände, kein eigenes Hosting
-          </span>
-        </summary>
-        <section class="kern-accordion__body">
-          <p class="kern-body">
-            Sämtliche Arbeitshilfen und Services werden laufend evaluiert und
-            weiterentwickelt. Somit bleiben sie aktuell und neue Entwicklungen
-            werden ohne eigenen Aufwand direkt in das Angebot integriert.
-          </p>
-        </section>
-      </details>
+      <KernAccordion title="Gemeinsamer Standard und Nachnutzung erprobter Prozesse">
+        <p class="kern-body">
+          Als methodische Prozessbegleitung sichert der Digitalcheck auf
+          Bundesebene die Digitaltauglichkeit von Regelungsvorhaben.
+          Bundesländer können diesen bewährten Prozess für ihre
+          Regelungsvorhaben auf Landesebene nutzen, statt ihn selbst neu zu
+          entwickeln. Der Bund stellt dafür seine digitale Infrastruktur auf
+          digitalcheck.gov.de zur Verfügung.
+        </p>
+      </KernAccordion>
+      <KernAccordion title="Eigener Auftritt auf digitalcheck.gov.de">
+        <p class="kern-body">
+          Sie erhalten eine eigene Unterseite auf digitalcheck.gov.de. Die
+          Inhalte der Seite werden individuell auf den Digitalcheck Ihres Landes
+          zugeschnitten, etwa durch die Hinterlegung der zuständigen Prüfstelle.
+          Das Digitalcheck Team des Bundes begleitet Sie bei diesem Prozess.
+        </p>
+      </KernAccordion>
+      <KernAccordion title="Umfangreiche Arbeitshilfen und Werkzeuge für Regelungsvorhaben">
+        <p class="kern-body">
+          Auf digitalcheck.gov.de sowie beim Zentrum für Legistik stehen
+          Legistinnen und Legisten{" "}
+          <a href="https://zfl.bund.de/werkzeuge/ressourcen" target="_blank">
+            Werkzeuge
+          </a>{" "}
+          und Vorlagen für die Erarbeitung von digitaltauglichen und praxisnahen
+          Regelungen zur Verfügung. Vom Bund erprobte Vorgehensweisen und Best
+          Practices wie die{" "}
+          <a href="https://zfl.bund.de/begleitungen" target="_blank">
+            Regelungsbegleitung
+          </a>{" "}
+          oder Schulungsformate können von den Ländern übernommen und als
+          Grundlage für eigene Prozesse genutzt werden.
+        </p>
+      </KernAccordion>
+      <KernAccordion title="Unterstützung bei der Erfüllung der EU-Interoperabilitätsverordnung">
+        <p class="kern-body">
+          Der Digitalcheck integriert die Anforderungen der
+          EU-Interoperabilitätsverordnung und stellt Legistinnen und Legisten
+          gezielte Arbeitshilfen zur Verfügung, um Regelungen so zu schreiben,
+          dass sie Grundlage für gut funktionierende, grenzüberschreitende
+          Verwaltungsleistungen sind.
+        </p>
+      </KernAccordion>
+      <KernAccordion title="Keine eigenen Entwicklungsaufwände, kein eigenes Hosting">
+        <p class="kern-body">
+          Sämtliche Arbeitshilfen und Services werden laufend evaluiert und
+          weiterentwickelt. Somit bleiben sie aktuell und neue Entwicklungen
+          werden ohne eigenen Aufwand direkt in das Angebot integriert.
+        </p>
+      </KernAccordion>
     </div>
   </section>
   <section>
