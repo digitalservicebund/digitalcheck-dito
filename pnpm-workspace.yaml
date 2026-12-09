@@ -1,5 +1,11 @@
 ignoreScripts: true
 overrides:
   "esbuild@<0.28.1": "^0.28.1"
+  # tar < 8 has vulnerabilities, node-gyp/pacote only support tar 7 (nodejs/node-gyp#3395).
+  # With tar 8, their streaming extract/pack calls throw. The license checker only loads them
+  # (Arborist.loadActual) and never calls tar, checked by code reading and runtime tracing.
+  # Remove when node-gyp/pacote support tar 8 or after migrating to @lizenz/checker.
+  "node-gyp>tar": ^8.0.2
+  "pacote>tar": ^8.0.2
 packages:
   - .
