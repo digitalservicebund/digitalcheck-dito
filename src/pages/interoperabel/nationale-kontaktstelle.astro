@@ -1,0 +1,232 @@
+---
+import Layout from "@/layouts/Layout.astro";
+import Hero from "@/components/Hero.astro";
+import ImageZoomable from "@/components/ImageZoomable.astro";
+import KernAccordion from "@/components/KernAccordion.astro";
+import { contact, ZFL_BASE_URL } from "@/config/constants";
+import { interoperabel_angrenzendesEuRecht } from "@/config/routes";
+import { withBase } from "@/utils/path";
+import IconMail from "~icons/ic/outline-mail";
+import IconPhone from "~icons/ic/outline-phone";
+import prozessNationaleKontaktstelleImage from "@/assets/images/prozess-nationale-kontaktstelle.png";
+
+export const frontmatter = {
+  title: "Nationale Kontaktstelle",
+};
+
+const IEA_URL =
+  "https://eur-lex.europa.eu/legal-content/DE/TXT/?uri=CELEX:32024R0903";
+---
+
+<Layout title={frontmatter.title}>
+  <main id="main" class="breakout-grid">
+    <Hero>
+      <h1>Nationale Kontaktstelle für ein interoperables Europa</h1>
+      <p>
+        Als nationale Kontaktstelle gemäß{" "}
+        <strong>Art. 17 der Verordnung (EU) 2024/903</strong> unterstützen wir
+      </p>
+      <ul>
+        <li>Behörden auf Bundes-, Landes- und kommunaler Ebene</li>
+        <li>Interessierte Akteurinnen und Akteure</li>
+        <li>Nationale Kontaktstellen anderer EU-Mitgliedstaaten</li>
+      </ul>
+      <ul class="list-unstyled mt-24 space-y-8">
+        <li>
+          <a class="kern-link items-center" href={contact.phone}>
+            <IconPhone class="size-24" aria-hidden="true" />
+            {contact.phoneDisplay}
+          </a>
+        </li>
+        <li>
+          <a
+            class="kern-link items-center"
+            href={`mailto:${contact.interoperabilityEmail}`}
+          >
+            <IconMail class="size-24" aria-hidden="true" />
+            {contact.interoperabilityEmail}
+          </a>
+        </li>
+      </ul>
+    </Hero>
+
+    <section class="breakout bg-kern-layout-layer-surface">
+      <h2>Aufgaben der nationalen Kontaktstelle</h2>
+      <p class="mb-32">
+        Als Nationale Kontaktstelle sind wir die zentrale Anlaufstelle in
+        Deutschland zur Umsetzung der{" "}
+        <a href={IEA_URL}>
+          Verordnung für ein interoperables Europa (EU) 2024/903
+        </a>
+        . Wir unterstützen Mitarbeitende der öffentlichen Verwaltung dabei, die
+        Interoperabilität von digitalen Systemen zu fördern, um eine vernetzte
+        und bürgernahe Verwaltung in ganz Europa zu ermöglichen.
+      </p>
+      <div>
+        <KernAccordion>
+          <Fragment slot="header">Unterstützung der Verwaltung</Fragment>
+          <div slot="body" class="kern-body">
+            <p>
+              Wir stellen die Methodik für die Interoperabilitätsbewertung
+              bereit und unterstützen bei der Durchführung. Ein wichtiger Aspekt
+              ist die Integration dieser Anforderungen in den bestehenden
+              Digitalcheck. Dabei unterstützen wir Sie im gesamten Prozess:
+            </p>
+            <ul>
+              <li>bei der Klärung von Fragen zur Interoperabilität</li>
+              <li>beim Ausfüllen der Bewertung</li>
+              <li>
+                und insbesondere beim Identifizieren sogenannter "verbindlicher
+                Anforderungen" und deren Auswirkungen auf die vier Ebenen der
+                Interoperabilität.
+              </li>
+            </ul>
+          </div>
+        </KernAccordion>
+        <KernAccordion>
+          <Fragment slot="header">Ansprechpartner</Fragment>
+          <p slot="body" class="kern-body">
+            Wir sind Ansprechpartner für verschiedene Akteure, darunter andere
+            nationale Kontaktstellen, die Bundesländer, den IT-Planungsrat, die
+            FITKO, sowie interessierte Personen und umsetzende Akteure.
+          </p>
+        </KernAccordion>
+        <KernAccordion>
+          <Fragment slot="header">
+            Austausch und Weiterentwicklung auf deutscher und europäischer Ebene
+          </Fragment>
+          <p slot="body" class="kern-body">
+            Wir nehmen aktiv an Diskussionen auf europäischer Ebene teil und
+            informieren mit dem zuständigen Referat im Bundesministerium für
+            Digitalisierung und Staatsmodernisierung das Interoperable Europe
+            Board. Unsere Aufgabe ist es auch, die Nachnutzung von Lösungen zu
+            fördern, Hilfestellung bei der Umsetzung von
+            Interoperabilitätsanforderungen zu leisten und das Thema in der
+            Verwaltung zu repräsentieren, indem wir bewährte Verfahren,
+            sogenannte Best Practices, teilen.
+          </p>
+        </KernAccordion>
+        <KernAccordion>
+          <Fragment slot="header">
+            Bereitstellung von Informationen und Austauschformaten
+          </Fragment>
+          <p slot="body" class="kern-body">
+            Wir stellen Wissen bereit und bereiten das Thema verständlich auf.
+            Dazu zählen <a href={`${ZFL_BASE_URL}/schulungen`}>Schulungen</a>{" "}
+            und verschiedene <a href={ZFL_BASE_URL}>Unterstützungsangebote</a>.
+          </p>
+        </KernAccordion>
+        <KernAccordion>
+          <Fragment slot="header">
+            Förderung von Nachnutzung, Kooperation und Zusammenarbeit
+          </Fragment>
+          <div slot="body" class="kern-body">
+            <p>
+              Wir stellen gute Beispiele bereit, unterstützen bei der
+              Nachnutzung und fördern sektorenübergreifende Zusammenarbeit.
+            </p>
+            <p>
+              Falls Sie mit Ihrem Land kooperieren wollen, melden Sie sich bei
+              uns.
+            </p>
+          </div>
+        </KernAccordion>
+      </div>
+    </section>
+
+    <section class="space-y-64">
+      <div class="space-y-32">
+        <div>
+          <h2>Nationale Umsetzung der EU-Interoperabilitätsverordnung</h2>
+          <p>
+            Seit Anfang 2025 muss die{" "}
+            <a href={IEA_URL}>
+              Verordnung für ein interoperables Europa (EU) 2024/903
+            </a>{" "}
+            in den EU Mitgliedstaaten verpflichtend umgesetzt werden. Damit sind
+            alle öffentlichen Einrichtungen in Europa, also EU-Institutionen,
+            ihre Mitgliedstaaten und auch deren Bundesländer und Kommunen,
+            verpflichtet Interoperabilitätsbewertungen durchzuführen.
+          </p>
+          <p>
+            Diese Bewertungen sind erforderlich, bevor neue oder geänderte
+            verbindliche Anforderungen beschlossen werden, um einen nahtlosen
+            Datenaustausch zwischen Behörden sicherzustellen und den
+            grenzüberschreitenden Zugang zu digitalen Verwaltungsleistungen in
+            der EU zu ermöglichen.
+          </p>
+          <p>
+            In Deutschland bettet sich diese Anforderung in die föderale
+            Zusammenarbeit wie folgt ein:
+          </p>
+        </div>
+        <figure class="space-y-24">
+          <ImageZoomable
+            src={prozessNationaleKontaktstelleImage}
+            alt="Netzwerkdiagramm, das die Interaktionen verschiedener deutscher und EU-Behörden im Kontext der EU-Interoperabilitätsverordnung zeigt. Es verdeutlicht, wie Akteurinnen und Akteure wie der IT-Planungsrat, die Nationale Kontaktstelle, das BMDS und die EU-Kommission bei der Umsetzung, Koordination und dem Reporting zusammenarbeiten."
+          />
+          <figcaption class="kern-subline kern-subline--small text-kern-layout-text-muted">
+            Das Organigramm zeigt die Interaktionen der Organisationen und
+            Behörden in Deutschland und der EU im Kontext der Verordnung (EU)
+            2024/903.
+          </figcaption>
+        </figure>
+      </div>
+      <div class="space-y-16 lg:grid lg:grid-cols-[336px_1fr] lg:gap-x-144 lg:space-y-0">
+        <h3 class="m-0">Beteiligte Behörden und Organisationen</h3>
+        <ul>
+          <li>
+            <strong>Bundesländer & Kommunen:</strong> Ausgangspunkt, mit dem
+            Hinweis auf die dezentrale Umsetzung durch das Bundesangebot.
+          </li>
+          <li>
+            <strong>IT-Planungsrat:</strong> Koordiniert und empfiehlt die
+            Integration von IT-Strategien.
+          </li>
+          <li>
+            <strong>Nationale Kontaktstelle:</strong> Zentraler Ansprechpartner
+            für Informationsaustausch und Koordination.
+          </li>
+          <li>
+            <strong>
+              Bundesministerium für Digitales und Staatsmodernisierung:
+            </strong>{" "}
+            Verantwortlich für die Integration in den Digitalcheck.
+          </li>
+          <li>
+            <strong>EU-Kommission:</strong> Beteiligte an der Weiterentwicklung
+            und Reportings.
+          </li>
+          <li>
+            <strong>27 EU-Staaten mit Kontaktstellen:</strong> Nationale
+            Kontaktstellen für Informationsaustausch.
+          </li>
+        </ul>
+      </div>
+      <div class="space-y-16 lg:grid lg:grid-cols-[336px_1fr] lg:gap-x-144 lg:space-y-0">
+        <h3 class="m-0">
+          Der rechtliche Rahmen: Einordnung in das EU-Ökosystem
+        </h3>
+        <div>
+          <p>
+            Der Interoperable Europe Act und der Europäische
+            Interoperabilitätsrahmen (EIF) sind Teil des Ökosystems der
+            EU-Rechtsakte für den digitalen Binnenmarkt. Weitere zentrale
+            Verordnungen, Richtlinien und Frameworks sind darin verankert.
+          </p>
+          <p>
+            Übersichten zu den EU-Rechtsakten finden Sie{" "}
+            <a href={withBase(interoperabel_angrenzendesEuRecht.path)}>hier</a>.
+          </p>
+          <p>
+            Deutschland integriert die Anforderungen der Verordnung (EU)
+            2024/903 in den Digitalcheck und folgt damit den Empfehlungen der
+            EU. Somit werden Ressourcen effizient genutzt und Doppelstrukturen
+            verhindert. Die nationale Kontaktstelle ist beim Digitalcheck-Team
+            angesiedelt.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+</Layout>
