@@ -1,9 +1,7 @@
-import { getDownloadableExtensionName } from "@/utils/fileExtensionUtils";
 import { withBase } from "@/utils/path";
 import type { Renderer, Tokens } from "marked";
 import { marked, Marked } from "marked";
 import { twMerge } from "tailwind-merge";
-import { dowloadIconString } from "./downloadIcon";
 
 export type RichTextProps = {
   markdown: string;
@@ -31,17 +29,7 @@ const RichText = ({
             ? token.raw.replace(`](${href}`, `](${withBase(href)}`)
             : token.raw;
         // render the link with the default renderer or a renderer that has overridden it
-        const linkHtml = marked.parseInline(raw) as string;
-        const ext = getDownloadableExtensionName(href);
-
-        // Force the browser to download links to PDF/Excel files
-        if (ext) {
-          return linkHtml
-            .replace(/^<a /, `<a download title="${token.text} (${ext}-Datei)"`)
-            .replace(`>${token.text}<`, `>${token.text}${dowloadIconString}<`);
-        }
-
-        return linkHtml;
+        return marked.parseInline(raw) as string;
       },
       ...rendererOptions,
     },

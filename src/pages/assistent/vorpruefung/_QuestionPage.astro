@@ -6,7 +6,7 @@ import WizardLayout from "@/layouts/WizardLayout.astro";
 import { assistent_vorpruefung } from "@/config/routes";
 import { answerOptions } from "@/wizard/vorpruefungSchema";
 import { getWizardSession } from "@/wizard/session";
-import HelpButton from "@/components/HelpButton";
+import HelpButton from "@/components/HelpButton.astro";
 
 interface Props {
   /** Short page title, used in the document title */
@@ -40,9 +40,7 @@ const labelId = "question-label";
     <div class="space-y-16">
       <h1 id={labelId} class="kern-heading-medium">
         {question}
-        {Astro.slots.has("help") && (
-          <HelpButton client:load sectionId={questionId} />
-        )}
+        {Astro.slots.has("help") && <HelpButton sectionId={questionId} />}
       </h1>
       <p class="kern-body kern-body--small">
         <slot />
