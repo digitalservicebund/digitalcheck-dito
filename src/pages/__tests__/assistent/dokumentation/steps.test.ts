@@ -1,7 +1,11 @@
 // @vitest-environment node
-import { dokumentationPrinzipienRoutes } from "@/config/prinzipienRoutes";
 import {
+  assistent_dokumentation_automatisierungBasiertAufEindeutigenRegelungen,
   assistent_dokumentation_beteiligungsformate,
+  assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen,
+  assistent_dokumentation_datenwiederverwendungBenoetigtEinheitlichesRecht,
+  assistent_dokumentation_digitaleAngeboteFuerAlleNutzbarGestalten,
+  assistent_dokumentation_etablierteTechnologienErmoeglichenEffizienteUmsetzung,
   assistent_dokumentation_euInteroperabilitaet,
   assistent_dokumentation_euInteroperabilitaet_organisatorisch,
   assistent_dokumentation_euInteroperabilitaet_rechtlich,
@@ -127,7 +131,13 @@ describe("Dokumentation step Prinzip", () => {
   });
 
   // The routes are ordered like the Prinzipien, their fields are numbered by it
-  const prinzipSteps = dokumentationPrinzipienRoutes.map(({ path }, index) => ({
+  const prinzipSteps = [
+    assistent_dokumentation_digitaleAngeboteFuerAlleNutzbarGestalten,
+    assistent_dokumentation_datenwiederverwendungBenoetigtEinheitlichesRecht,
+    assistent_dokumentation_etablierteTechnologienErmoeglichenEffizienteUmsetzung,
+    assistent_dokumentation_automatisierungBasiertAufEindeutigenRegelungen,
+    assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen,
+  ].map(({ path }, index) => ({
     path,
     prinzip: createPrinzip(index + 1),
   }));

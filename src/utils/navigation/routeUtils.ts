@@ -1,16 +1,8 @@
-import {
-  dokumentationPrinzipienRoutes,
-  prinzipienRoutes,
-} from "@/config/prinzipienRoutes";
 import { allRoutes, type Route } from "@/config/routes";
 import { isProduction } from "@/config/stage";
 import { removeTrailingSlash } from "../path";
 
-const navigationRoutes: Route[] = [
-  ...allRoutes,
-  ...prinzipienRoutes,
-  ...dokumentationPrinzipienRoutes,
-];
+const navigationRoutes: readonly Route[] = allRoutes;
 
 export const getRouteByPath = (path: string): Route | null =>
   navigationRoutes.find((route) => route.path === removeTrailingSlash(path)) ??

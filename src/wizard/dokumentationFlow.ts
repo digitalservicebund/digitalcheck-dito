@@ -1,4 +1,3 @@
-import { dokumentationPrinzipienRoutes } from "@/config/prinzipienRoutes";
 import {
   assistent_dokumentation_abschliessen,
   assistent_dokumentation_beteiligungsformate,
@@ -11,6 +10,11 @@ import {
   assistent_dokumentation_euInteroperabilitaet_veroeffentlichung,
   assistent_dokumentation_regelungsvorhaben,
   assistent_dokumentation_zusammenfassung,
+  assistent_dokumentation_digitaleAngeboteFuerAlleNutzbarGestalten as prinzip1,
+  assistent_dokumentation_datenwiederverwendungBenoetigtEinheitlichesRecht as prinzip2,
+  assistent_dokumentation_etablierteTechnologienErmoeglichenEffizienteUmsetzung as prinzip3,
+  assistent_dokumentation_automatisierungBasiertAufEindeutigenRegelungen as prinzip4,
+  assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen as prinzip5,
 } from "@/config/routes";
 import { removeTrailingSlash } from "@/utils/path";
 import { compileFlowConfig, type NodeKey } from "form-graph-engine";
@@ -23,11 +27,6 @@ import {
   verbindlicheAnforderungenSchema,
   veroeffentlichungSchema,
 } from "./dokumentationSchema";
-
-// The Prinzip pages share the dynamic route [principleId].astro, so their paths
-// come from prinzipienRoutes.ts (sorted by order) instead of the generated routes.
-const [prinzip1, prinzip2, prinzip3, prinzip4, prinzip5] =
-  dokumentationPrinzipienRoutes;
 
 // Page schemas live in dokumentationSchema.ts, so steps can use them too (see stepFields).
 // TODO: add remaining page schemas

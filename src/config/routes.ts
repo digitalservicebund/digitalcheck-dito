@@ -43,6 +43,17 @@ export const assistent_dokumentation_abschliessen = {
   navOrder: 10,
 } as const;
 
+export const assistent_dokumentation_automatisierungBasiertAufEindeutigenRegelungen = {
+  key: "assistent_dokumentation_automatisierungBasiertAufEindeutigenRegelungen",
+  path: "/assistent/dokumentation/automatisierung-basiert-auf-eindeutigen-regelungen",
+  title: "Prinzip 4: Automatisierung basiert auf eindeutigen Regelungen",
+  parent: assistent_dokumentation,
+  sitemap: false,
+  isStagingOnly: false,
+  navOrder: 6,
+  navLabel: "Prinzip 4",
+} as const;
+
 export const assistent_dokumentation_beteiligungsformate = {
   key: "assistent_dokumentation_beteiligungsformate",
   path: "/assistent/dokumentation/beteiligungsformate",
@@ -51,6 +62,50 @@ export const assistent_dokumentation_beteiligungsformate = {
   sitemap: false,
   isStagingOnly: false,
   navOrder: 2,
+} as const;
+
+export const assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen = {
+  key: "assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen",
+  path: "/assistent/dokumentation/datenschutz-und-informationssicherheit-schaffen-vertrauen",
+  title: "Prinzip 5: Datenschutz und Informationssicherheit schaffen Vertrauen",
+  parent: assistent_dokumentation,
+  sitemap: false,
+  isStagingOnly: false,
+  navOrder: 7,
+  navLabel: "Prinzip 5",
+} as const;
+
+export const assistent_dokumentation_datenwiederverwendungBenoetigtEinheitlichesRecht = {
+  key: "assistent_dokumentation_datenwiederverwendungBenoetigtEinheitlichesRecht",
+  path: "/assistent/dokumentation/datenwiederverwendung-benoetigt-einheitliches-recht",
+  title: "Prinzip 2: Datenwiederverwendung benötigt einheitliches Recht",
+  parent: assistent_dokumentation,
+  sitemap: false,
+  isStagingOnly: false,
+  navOrder: 4,
+  navLabel: "Prinzip 2",
+} as const;
+
+export const assistent_dokumentation_digitaleAngeboteFuerAlleNutzbarGestalten = {
+  key: "assistent_dokumentation_digitaleAngeboteFuerAlleNutzbarGestalten",
+  path: "/assistent/dokumentation/digitale-angebote-fuer-alle-nutzbar-gestalten",
+  title: "Prinzip 1: Digitale Angebote für alle nutzbar gestalten",
+  parent: assistent_dokumentation,
+  sitemap: false,
+  isStagingOnly: false,
+  navOrder: 3,
+  navLabel: "Prinzip 1",
+} as const;
+
+export const assistent_dokumentation_etablierteTechnologienErmoeglichenEffizienteUmsetzung = {
+  key: "assistent_dokumentation_etablierteTechnologienErmoeglichenEffizienteUmsetzung",
+  path: "/assistent/dokumentation/etablierte-technologien-ermoeglichen-effiziente-umsetzung",
+  title: "Prinzip 3: Etablierte Technologien ermöglichen effiziente Umsetzung",
+  parent: assistent_dokumentation,
+  sitemap: false,
+  isStagingOnly: false,
+  navOrder: 5,
+  navLabel: "Prinzip 3",
 } as const;
 
 export const assistent_dokumentation_euInteroperabilitaet = {
@@ -460,6 +515,61 @@ export const prinzipien = {
   isStagingOnly: false,
 } as const;
 
+export const prinzipien_automatisierungBasiertAufEindeutigenRegelungen = {
+  key: "prinzipien_automatisierungBasiertAufEindeutigenRegelungen",
+  path: "/prinzipien/automatisierung-basiert-auf-eindeutigen-regelungen",
+  title: "Prinzip 4: Automatisierung basiert auf eindeutigen Regelungen",
+  parent: prinzipien,
+  sitemap: true,
+  isStagingOnly: false,
+  navOrder: 4,
+  navLabel: "Prinzip 4: Automatisierung",
+} as const;
+
+export const prinzipien_datenschutzUndInformationssicherheitSchaffenVertrauen = {
+  key: "prinzipien_datenschutzUndInformationssicherheitSchaffenVertrauen",
+  path: "/prinzipien/datenschutz-und-informationssicherheit-schaffen-vertrauen",
+  title: "Prinzip 5: Datenschutz und Informationssicherheit schaffen Vertrauen",
+  parent: prinzipien,
+  sitemap: true,
+  isStagingOnly: false,
+  navOrder: 5,
+  navLabel: "Prinzip 5: Datenschutz und Informationssicherheit",
+} as const;
+
+export const prinzipien_datenwiederverwendungBenoetigtEinheitlichesRecht = {
+  key: "prinzipien_datenwiederverwendungBenoetigtEinheitlichesRecht",
+  path: "/prinzipien/datenwiederverwendung-benoetigt-einheitliches-recht",
+  title: "Prinzip 2: Datenwiederverwendung benötigt einheitliches Recht",
+  parent: prinzipien,
+  sitemap: true,
+  isStagingOnly: false,
+  navOrder: 2,
+  navLabel: "Prinzip 2: Datenwiederverwendung",
+} as const;
+
+export const prinzipien_digitaleAngeboteFuerAlleNutzbarGestalten = {
+  key: "prinzipien_digitaleAngeboteFuerAlleNutzbarGestalten",
+  path: "/prinzipien/digitale-angebote-fuer-alle-nutzbar-gestalten",
+  title: "Prinzip 1: Digitale Angebote für alle nutzbar gestalten",
+  parent: prinzipien,
+  sitemap: true,
+  isStagingOnly: false,
+  navOrder: 1,
+  navLabel: "Prinzip 1: Nutzbare Gestaltung",
+} as const;
+
+export const prinzipien_etablierteTechnologienErmoeglichenEffizienteUmsetzung = {
+  key: "prinzipien_etablierteTechnologienErmoeglichenEffizienteUmsetzung",
+  path: "/prinzipien/etablierte-technologien-ermoeglichen-effiziente-umsetzung",
+  title: "Prinzip 3: Etablierte Technologien ermöglichen effiziente Umsetzung",
+  parent: prinzipien,
+  sitemap: true,
+  isStagingOnly: false,
+  navOrder: 3,
+  navLabel: "Prinzip 3: Etablierte Technologien",
+} as const;
+
 export const sitemap = {
   key: "sitemap",
   path: "/sitemap",
@@ -473,7 +583,12 @@ export const allRoutes = [
   assistent,
   assistent_dokumentation,
   assistent_dokumentation_abschliessen,
+  assistent_dokumentation_automatisierungBasiertAufEindeutigenRegelungen,
   assistent_dokumentation_beteiligungsformate,
+  assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen,
+  assistent_dokumentation_datenwiederverwendungBenoetigtEinheitlichesRecht,
+  assistent_dokumentation_digitaleAngeboteFuerAlleNutzbarGestalten,
+  assistent_dokumentation_etablierteTechnologienErmoeglichenEffizienteUmsetzung,
   assistent_dokumentation_euInteroperabilitaet,
   assistent_dokumentation_euInteroperabilitaet_organisatorisch,
   assistent_dokumentation_euInteroperabilitaet_rechtlich,
@@ -516,5 +631,10 @@ export const allRoutes = [
   kontakt,
   normenkontrollrat,
   prinzipien,
+  prinzipien_automatisierungBasiertAufEindeutigenRegelungen,
+  prinzipien_datenschutzUndInformationssicherheitSchaffenVertrauen,
+  prinzipien_datenwiederverwendungBenoetigtEinheitlichesRecht,
+  prinzipien_digitaleAngeboteFuerAlleNutzbarGestalten,
+  prinzipien_etablierteTechnologienErmoeglichenEffizienteUmsetzung,
   sitemap,
 ] as const;
