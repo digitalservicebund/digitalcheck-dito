@@ -11,10 +11,8 @@ import {
   assistent_vorpruefung_ergebnis,
   barrierefreiheit,
   datenschutz,
-  grundlagen,
   home,
   impressum,
-  prinzipien,
   type Route,
 } from "@/config/routes";
 import { questionNames, resultRows } from "@/wizard/vorpruefungResult";
@@ -29,13 +27,6 @@ function getExpectedTitle(route: Pick<Route, "path" | "title">) {
 
   if (route.path === home.path)
     return "Digitalcheck: Digitaltaugliche Regelungen erarbeiten";
-  if (
-    route.path === grundlagen.path ||
-    route.path === "/grundlagen/fuenf-prinzipien"
-  ) {
-    // this page does not exist and redirects to the sub-page
-    return `${prinzipien.title}${titleSuffix}`;
-  }
   if (route.path === assistent_dokumentation_abschliessen.path) {
     // only reachable once all pages are answered, redirects to the first page otherwise
     return `Dokumentation: ${assistent_dokumentation_regelungsvorhaben.title}${titleSuffix}`;

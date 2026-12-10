@@ -360,15 +360,6 @@ export const dev = {
   isStagingOnly: true,
 } as const;
 
-export const grundlagen = {
-  key: "grundlagen",
-  path: "/grundlagen",
-  title: "Grundlagen",
-  parent: null,
-  sitemap: true,
-  isStagingOnly: false,
-} as const;
-
 export const home = {
   key: "home",
   path: "/",
@@ -514,7 +505,6 @@ export const allRoutes = [
   dasIstNeu,
   datenschutz,
   dev,
-  grundlagen,
   home,
   impressum,
   interoperabel,
