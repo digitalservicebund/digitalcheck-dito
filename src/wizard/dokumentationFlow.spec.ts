@@ -1,6 +1,6 @@
-import { dokumentationPrinzipienRoutes } from "@/config/prinzipienRoutes";
 import {
   assistent_dokumentation_abschliessen,
+  assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen,
   assistent_dokumentation_euInteroperabilitaet,
   assistent_dokumentation_euInteroperabilitaet_verbindlicheAnforderungen,
   assistent_dokumentation_euInteroperabilitaet_veroeffentlichung,
@@ -17,7 +17,9 @@ describe("getSectionProgress", () => {
       getSectionProgress(assistent_dokumentation_regelungsvorhaben.path),
     ).toEqual({ label: "Prinzipien", current: 1, total: 7 });
     expect(
-      getSectionProgress(`${dokumentationPrinzipienRoutes[4].path}/`),
+      getSectionProgress(
+        `${assistent_dokumentation_datenschutzUndInformationssicherheitSchaffenVertrauen.path}/`,
+      ),
     ).toEqual({ label: "Prinzipien", current: 7, total: 7 });
   });
 

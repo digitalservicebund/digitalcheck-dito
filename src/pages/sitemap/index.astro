@@ -2,6 +2,7 @@
 import { allRoutes, home, type Route } from "@/config/routes";
 import Layout from "@/layouts/Layout.astro";
 import Hero from "@/components/Hero.astro";
+import { orderRoutesForNavigation } from "@/utils/navigation/routeUtils";
 import SitemapList from "./_SitemapList.astro";
 
 export const frontmatter = {
@@ -27,6 +28,9 @@ const groupRoutesByParent = (routes: readonly Route[]): RouteWithChildren[] => {
       parentRoute.children.push(routeMap.get(route.path)!);
     }
   });
+
+  // Order siblings like the navigation does (navOrder, then path)
+  routeMap.forEach((route) => route.children.sort(orderRoutesForNavigation));
 
   return Array.from(routeMap.values()).filter(
     (route) => route.path === home.path,

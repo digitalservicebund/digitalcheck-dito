@@ -8,12 +8,8 @@ import Hero from "@/components/Hero.astro";
 import TocContainer from "@/components/TocContainer.astro";
 import type { Prinzip } from "@/content.config";
 import { getCollection } from "astro:content";
+import type { FrontmatterFn } from "astro-route-generator";
 import Aspect from "./_Aspect.astro";
-
-export const frontmatter = {
-  title: "Fünf Prinzipien",
-  sitemap: false,
-};
 
 type PrinzipWithBeschreibung = Prinzip & { Beschreibung: string };
 
@@ -33,15 +29,23 @@ export async function getStaticPaths() {
   }));
 }
 
-const { prinzip, next } = Astro.props;
+// Route metadata per Prinzip, generated into @/config/routes
+export const frontmatter: FrontmatterFn<typeof getStaticPaths> = ({
+  props: { prinzip },
+}) => ({
+  title: `Prinzip ${prinzip.order}: ${prinzip.Name}`,
+  sitemap: true,
+  navOrder: prinzip.order,
+  navLabel: `Prinzip ${prinzip.order}: ${prinzip.Kurzbezeichnung}`,
+});
 
-const title = prinzip ? `Prinzip: ${prinzip.Name}` : "Fünf Prinzipien";
+const { prinzip, next } = Astro.props;
 
 // Alternating backgrounds are only used for principles with 3+ aspects.
 const striped = prinzip.Aspekte.length >= 3;
 ---
 
-<Layout title={title}>
+<Layout title={frontmatter(Astro).title}>
   <main id="main">
     <div class="breakout-grid-toc">
       <Hero>
