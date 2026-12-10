@@ -1,88 +1,53 @@
-import { expect, test } from "@playwright/test";
+import { type APIRequestContext, expect, test } from "@playwright/test";
+import { JSDOM } from "jsdom";
 
 import {
   allRoutes,
   assistent,
   assistent_dokumentation,
-  assistent_dokumentation_abschliessen,
-  assistent_dokumentation_regelungsvorhaben,
   assistent_erarbeitung,
   assistent_vorpruefung,
-  assistent_vorpruefung_ergebnis,
   barrierefreiheit,
   datenschutz,
   home,
   impressum,
   type Route,
 } from "@/config/routes";
-import { questionNames, resultRows } from "@/wizard/vorpruefungResult";
-import { waitForHydration } from "./helpers";
 
-function isSubpage(route: Pick<Route, "path">, parent: Pick<Route, "path">) {
-  return route.path.startsWith(`${parent.path}/`);
+async function getTitle(request: APIRequestContext, path: string) {
+  const html = await (await request.get(path)).text();
+  return new JSDOM(html).window.document.title;
 }
 
-function getExpectedTitle(route: Pick<Route, "path" | "title">) {
-  const titleSuffix = " — Digitalcheck";
-
+function getExpectedTitle(route: Route) {
   if (route.path === home.path)
     return "Digitalcheck: Digitaltaugliche Regelungen erarbeiten";
-  if (route.path === assistent_dokumentation_abschliessen.path) {
-    // only reachable once all pages are answered, redirects to the first page otherwise
-    return `Dokumentation: ${assistent_dokumentation_regelungsvorhaben.title}${titleSuffix}`;
-  }
-  if (isSubpage(route, assistent_dokumentation)) {
-    return `Dokumentation: ${route.title}${titleSuffix}`;
-  }
-  if (isSubpage(route, assistent_erarbeitung)) {
-    return `Erarbeitung: ${route.title}${titleSuffix}`;
-  }
-  if (isSubpage(route, assistent_vorpruefung)) {
-    return `Vorprüfung: ${route.title}${titleSuffix}`;
-  }
-
-  return `${route.title}${titleSuffix}`;
+  // section-prefixed titles, e.g. "Vorprüfung: IT-System – Digitalcheck"
+  const section = (
+    [
+      [assistent_dokumentation, "Dokumentation"],
+      [assistent_erarbeitung, "Erarbeitung"],
+      [assistent_vorpruefung, "Vorprüfung"],
+    ] as const
+  ).find(([parent]) => route.path.startsWith(`${parent.path}/`))?.[1];
+  return `${section ? `${section}: ` : ""}${route.title} — Digitalcheck`;
 }
 
 test.describe("page titles", () => {
   allRoutes
-    .filter(
-      (route) =>
-        !route.isStagingOnly &&
-        !route.path.endsWith(".pdf") &&
-        !route.path.startsWith(assistent_vorpruefung.path),
-    )
+    .filter((route) => !route.isStagingOnly)
     .forEach((route) => {
-      test(`${route.path} has correct title`, async ({ page }) => {
-        await page.goto(route.path);
-        await expect(page).toHaveTitle(getExpectedTitle(route));
+      test(`${route.path} has correct title`, async ({ request }) => {
+        expect(await getTitle(request, route.path)).toBe(
+          getExpectedTitle(route),
+        );
       });
     });
 
-  // pre-check pages redirect to first unanswered question
-  test("pre-check page titles", async ({ page }) => {
-    await page.goto(assistent_vorpruefung.path);
-    await expect(page).toHaveTitle(getExpectedTitle(assistent_vorpruefung));
-
-    const questions = questionNames.map((name) => resultRows[name].route);
-    await page.goto(questions[0].path);
-    for (const question of questions) {
-      await page.waitForURL(question.path);
-      await waitForHydration(page);
-      await expect(page).toHaveTitle(getExpectedTitle(question));
-      await page.getByLabel("Ja").click();
-      await page.getByRole("link", { name: "Weiter", exact: true }).click();
-    }
-
-    await expect(page).toHaveURL(assistent_vorpruefung_ergebnis.path);
-    await expect(page).toHaveTitle(
-      getExpectedTitle(assistent_vorpruefung_ergebnis),
+  test("error page title is correct", async ({ request }) => {
+    expect(await getTitle(request, "/does-not-exist")).toBe(
+      "Fehler — Digitalcheck",
     );
-  });
-
-  test("error page title is correct", async ({ page }) => {
-    await page.goto("/does-not-exist");
-    await expect(page).toHaveTitle("Fehler — Digitalcheck");
   });
 });
 
