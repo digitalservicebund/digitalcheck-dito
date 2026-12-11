@@ -53,8 +53,8 @@ importers:
         specifier: ^7.4.14
         version: 7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
       astro-route-generator:
-        specifier: github:digitalservicebund/astro-route-generator#0.5.0
-        version: https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/a65799794a69d7af8e1bf598670d6b1cf27801fd(astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
+        specifier: github:digitalservicebund/astro-route-generator#0.4.3
+        version: https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/9b0bfba2a1799cfa1a62e0ba22a835a51e82f0fa(astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1))
       docx:
         specifier: ^9.16.2
         version: 9.16.2
@@ -1630,9 +1630,9 @@ packages:
     resolution: {integrity: sha512-WavQUarfgwSbpCq4xsdcIBdX5KArfI2d6DD8EIloJIMthnB1508iNpx4C77EhUyMd03LpEt8HAPzwF/cG0V39g==}
     engines: {node: ^22.22.3 || ^24.16.0 || >=26.3.0}
 
-  astro-route-generator@https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/a65799794a69d7af8e1bf598670d6b1cf27801fd:
-    resolution: {gitHosted: true, integrity: sha512-2DcJFp+w5+YWMywl6C+vpevmIBeWnsZMysOkrOUb7zNcjMhOdHO3rypQUDuJtRlcOViPLvsUMkTmdBWY7HSJPw==, tarball: https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/a65799794a69d7af8e1bf598670d6b1cf27801fd}
-    version: 0.5.0
+  astro-route-generator@https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/9b0bfba2a1799cfa1a62e0ba22a835a51e82f0fa:
+    resolution: {gitHosted: true, integrity: sha512-CcfJz2v+nXJ6N8HZ3g1Tq1idnI5uXgm8P85sbry9DM1w/6lHQgLHU9AdokdfOD+6oXU5r4QYrlNLrk5Qo8Ztog==, tarball: https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/9b0bfba2a1799cfa1a62e0ba22a835a51e82f0fa}
+    version: 0.4.3
     peerDependencies:
       astro: '>=4.0.0'
 
@@ -5820,7 +5820,7 @@ snapshots:
     transitivePeerDependencies:
       - supports-color
 
-  astro-route-generator@https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/a65799794a69d7af8e1bf598670d6b1cf27801fd(astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
+  astro-route-generator@https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/9b0bfba2a1799cfa1a62e0ba22a835a51e82f0fa(astro@7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)):
     dependencies:
       astro: 7.4.14(@types/node@26.6.11)(jiti@2.7.0)(yaml@2.9.1)
       js-yaml: 5.5.1
