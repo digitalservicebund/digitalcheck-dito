@@ -9,7 +9,6 @@ import RadioField from "@/components/wizard/RadioField.astro";
 import ShowIf from "@/components/wizard/ShowIf.astro";
 import TextareaField from "@/components/wizard/TextareaField.astro";
 import { prinzipien } from "@/config/routes";
-import { getPrinzipienStaticPaths } from "@/content.config";
 import { slugify } from "@/utils/utilFunctions";
 import {
   bewertungOptions,
@@ -19,9 +18,16 @@ import {
 } from "@/wizard/dokumentationSchema";
 import { stepFields } from "@/wizard/stepFields";
 import type { FrontmatterFn } from "astro-route-generator";
+import { getCollection } from "astro:content";
 import StepPage from "./_StepPage.astro";
 
-export const getStaticPaths = getPrinzipienStaticPaths;
+export async function getStaticPaths() {
+  const entries = await getCollection("prinzipien");
+  return entries.map(({ data: prinzip }) => ({
+    params: { principleId: prinzip.URLBezeichnung },
+    props: { prinzip },
+  }));
+}
 
 // Route metadata per Prinzip, generated into @/config/routes
 export const frontmatter: FrontmatterFn<typeof getStaticPaths> = ({
