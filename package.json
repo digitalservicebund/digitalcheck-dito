@@ -52,7 +52,7 @@
     "docx": "^9.16.2",
     "file-saver": "^2.0.5",
     "form-graph-engine": "github:digitalservicebund/form-graph-engine#v0.0.10",
-    "marked": "^18.4.0",
+    "marked": "^18.4.1",
     "nanostores": "^1.5.5",
     "posthog-js": "^1.457.12",
     "react": "^19.3.1",
