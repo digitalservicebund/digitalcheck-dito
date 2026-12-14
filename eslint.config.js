@@ -40,9 +40,7 @@ export default defineConfig(
       jsxA11y.configs.recommended,
       reactRefresh.configs.vite,
     ],
-    languageOptions: {
-      parserOptions: { projectService: true },
-    },
+    languageOptions: { parserOptions: { projectService: true } },
     rules: {
       "@typescript-eslint/no-unused-vars": [
         "error",
