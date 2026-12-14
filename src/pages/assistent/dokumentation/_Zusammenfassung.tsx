@@ -226,7 +226,10 @@ export default function Zusammenfassung({
                 antwort === "yes" && [
                   "Schwerpunkte",
                   selected.length > 0 ? (
-                    <ul className="list-unstyled flex flex-wrap gap-8">
+                    <ul
+                      key="schwerpunkte"
+                      className="list-unstyled flex flex-wrap gap-8"
+                    >
                       {selected.map((slug) => (
                         <li
                           key={slug}
@@ -298,7 +301,10 @@ export default function Zusammenfassung({
                           [
                             "Für welche Bereiche sind diese Dienste relevant?",
                             anforderung.bereiche.length > 0 ? (
-                              <ul className="list-disc space-y-8 ps-24">
+                              <ul
+                                key="bereiche"
+                                className="list-disc space-y-8 ps-24"
+                              >
                                 {anforderung.bereiche.map((bereich) => (
                                   <li key={bereich}>
                                     {bereichLabels[bereich]}
