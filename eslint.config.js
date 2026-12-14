@@ -1,9 +1,9 @@
+import eslintReact from "@eslint-react/eslint-plugin";
 import eslint from "@eslint/js";
 import eslintConfigPrettier from "eslint-config-prettier/flat";
 import eslintPluginAstro from "eslint-plugin-astro";
 import jsxA11y from "eslint-plugin-jsx-a11y";
 import playwright from "eslint-plugin-playwright";
-import reactPlugin from "eslint-plugin-react";
 import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
 import testingLibrary from "eslint-plugin-testing-library";
@@ -34,19 +34,37 @@ export default defineConfig(
     extends: [
       eslint.configs.recommended,
       tseslint.configs.recommendedTypeChecked,
-      reactPlugin.configs.flat.recommended,
-      reactPlugin.configs.flat["jsx-runtime"],
+      eslintReact.configs["recommended-typescript"],
       reactHooks.configs.flat.recommended,
+      eslintReact.configs["disable-conflict-eslint-plugin-react-hooks"],
       jsxA11y.flatConfigs.recommended,
       reactRefresh.configs.vite,
     ],
-    languageOptions: { parserOptions: { projectService: true } },
-    settings: { react: { version: "detect" } },
+    languageOptions: {
+      parserOptions: { projectService: true },
+    },
     rules: {
       "@typescript-eslint/no-unused-vars": [
         "error",
         { varsIgnorePattern: "^_" },
       ],
+      // Extra rules to match the previous configuration:
+      // Rules not present in previous eslint-plugin-react config
+      "@eslint-react/dom-no-dangerously-set-innerhtml": "off",
+      "@eslint-react/no-array-index-key": "off",
+      // Rules not present in react-hooks config (present in @eslint-react)
+      "@eslint-react/immutability": "error",
+      "@eslint-react/globals": "error",
+      "@eslint-react/refs": "error",
+      // Rules from react-hooks config (missing in @eslint-react)
+      "@eslint-react/purity": "error",
+      "@eslint-react/set-state-in-effect": "error",
+      "@eslint-react/unsupported-syntax": "warn",
+      // Rules from eslint-plugin-react config (missing in @eslint-react)
+      "@eslint-react/dom-no-unknown-property": "error",
+      "@eslint-react/dom-no-unsafe-target-blank": "error",
+      "@eslint-react/no-missing-component-display-name": "error",
+      "@eslint-react/jsx-no-comment-textnodes": "error",
     },
   },
   // Unit tests (Vitest)
