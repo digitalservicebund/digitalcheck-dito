@@ -2,7 +2,7 @@ import eslintReact from "@eslint-react/eslint-plugin";
 import eslint from "@eslint/js";
 import eslintConfigPrettier from "eslint-config-prettier/flat";
 import eslintPluginAstro from "eslint-plugin-astro";
-import jsxA11y from "eslint-plugin-jsx-a11y";
+import jsxA11y from "eslint-plugin-jsx-a11y-x";
 import playwright from "eslint-plugin-playwright";
 import reactHooks from "eslint-plugin-react-hooks";
 import reactRefresh from "eslint-plugin-react-refresh";
@@ -37,7 +37,7 @@ export default defineConfig(
       eslintReact.configs["recommended-typescript"],
       reactHooks.configs.flat.recommended,
       eslintReact.configs["disable-conflict-eslint-plugin-react-hooks"],
-      jsxA11y.flatConfigs.recommended,
+      jsxA11y.configs.recommended,
       reactRefresh.configs.vite,
     ],
     languageOptions: {
