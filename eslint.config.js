@@ -51,16 +51,17 @@ export default defineConfig(
       // Extra rules to match the previous configuration:
       // Rules not present in previous eslint-plugin-react config
       "@eslint-react/dom-no-dangerously-set-innerhtml": "off",
+      "@eslint-react/naming-convention-ref-name": "off",
       "@eslint-react/no-array-index-key": "off",
-      // Rules not present in react-hooks config (present in @eslint-react)
+      // Rules present in react-hooks config (missing in @eslint-react)
       "@eslint-react/immutability": "error",
       "@eslint-react/globals": "error",
       "@eslint-react/refs": "error",
-      // Rules from react-hooks config (missing in @eslint-react)
+      // Severity mismatch between react-hooks and @eslint-react
       "@eslint-react/purity": "error",
       "@eslint-react/set-state-in-effect": "error",
       "@eslint-react/unsupported-syntax": "warn",
-      // Rules from eslint-plugin-react config (missing in @eslint-react)
+      // Rules present in eslint-plugin-react config (missing in @eslint-react)
       "@eslint-react/dom-no-unknown-property": "error",
       "@eslint-react/dom-no-unsafe-target-blank": "error",
       "@eslint-react/no-missing-component-display-name": "error",
