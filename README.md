@@ -33,6 +33,7 @@ The following hooks are configured in `lefthook.yml`:
   - `lint`: Fixes and checks for linting errors in staged files.
   - `format`: Formats staged files using Prettier.
   - `talisman` & `gitleaks`: Scan for secrets and sensitive information in your commit.
+  - `office-metadata`: Blocks commits of Office files (docx, pptx, xlsx) that contain names in their metadata.
 - **On `git push`**:
   - `licenses-audit`: Verifies that dependency licenses comply with the project's policy.
 
@@ -120,6 +121,7 @@ The project uses [ESLint](https://eslint.org/docs/latest/) for linting and [Pret
 - Check for linting errors: `pnpm lint`
 - Autofix linting issues: `pnpm lint:fix`
 - Check types: `pnpm typecheck`
+- Check Office files for names in their metadata: `pnpm audit:office-metadata`
 
 ## Build for Production
 

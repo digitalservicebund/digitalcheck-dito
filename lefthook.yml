@@ -13,6 +13,10 @@ pre-commit:
       run: pnpm format:fix-selected {staged_files}
       glob: "*.{js,cjs,mjs,ts,jsx,tsx,json,css,md,yml,yaml,html,astro}"
       stage_fixed: true
+    office-metadata:
+      tags: security audit
+      run: scripts/check-office-metadata.sh {staged_files}
+      glob: "*.{docx,pptx,xlsx}"
 pre-push:
   # parallel to false, because lint and typecheck run react-router typegen and this sometimes fails because they override each other
   parallel: false
