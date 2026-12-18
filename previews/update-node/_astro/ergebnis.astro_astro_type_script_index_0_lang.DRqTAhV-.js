@@ -1,0 +1,1 @@
+import{j as e,n as t}from"./stores.Blw1JKhs.js";var{$isReachable:n,$resumePath:r}=t.vorpruefung;n.subscribe(t=>{t(e.path)||globalThis.location.replace(r.get())});
