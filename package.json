@@ -48,7 +48,7 @@
     "@tailwindcss/vite": "^4.3.5",
     "@types/alpinejs": "^3.17.0",
     "alpinejs": "^3.17.6",
-    "astro": "^7.5.1",
+    "astro": "^7.5.2",
     "astro-route-generator": "github:digitalservicebund/astro-route-generator#0.5.0",
     "docx": "^9.16.2",
     "file-saver": "^2.0.5",
