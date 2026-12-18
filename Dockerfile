@@ -1,13 +1,13 @@
 # Download and install the dependencies for building the app
-FROM node:26.14.0-alpine3.23 AS base
+FROM node:26.15.1-alpine3.24 AS base
 
 ENV PNPM_HOME="/pnpm"
 ENV MISE_DATA_DIR="/mise"
 ENV PATH="$PNPM_HOME:/mise/shims:$PATH"
-# Alpine v3.23's own community repo ships mise 2025.8.20, which predates aqua
+# Alpine v3.24's own community repo ships mise 2025.12.13, which predates aqua
 # libc-variant support (https://github.com/jdx/mise/pull/9652) and fails to
 # install musl-aware tools like pnpm. Pull mise from edge instead, keeping the
-# rest of the base image on v3.23.
+# rest of the base image on v3.24.
 RUN apk add --no-cache --repository=https://dl-cdn.alpinelinux.org/alpine/edge/community mise
 
 FROM base AS build
