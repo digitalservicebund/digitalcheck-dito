@@ -56,8 +56,8 @@ importers:
         specifier: github:digitalservicebund/astro-route-generator#0.5.0
         version: https://codeload.github.com/digitalservicebund/astro-route-generator/tar.gz/a65799794a69d7af8e1bf598670d6b1cf27801fd(astro@7.5.2(@types/node@26.6.12)(@typescript-eslint/types@8.76.0)(jiti@2.7.0)(yaml@2.9.1))
       docx:
-        specifier: ^9.16.2
-        version: 9.16.2
+        specifier: ^9.18.0
+        version: 9.18.0
       file-saver:
         specifier: ^2.0.5
         version: 2.0.5
@@ -2106,8 +2106,8 @@ packages:
   dingbat-to-unicode@1.0.2:
     resolution: {integrity: sha512-R0bRerYzy/EZP6QzD3Hkl6JjUDA1Mnn+pd928w0nWjPzihnbAR6dcjGJGiRyznj5E4S1duEKzWrTqw02DPcdzg==}
 
-  docx@9.16.2:
-    resolution: {integrity: sha512-fAfSwHxuZMad4f3c8A58mATZIv9SV4bm2rDBoFHvUaGdeT06SvJpLY0Q+eJAvCNCnIISQr1Hmu740y83WJa77w==}
+  docx@9.18.0:
+    resolution: {integrity: sha512-lApU3iQTEJhn1smZ7hKN5Jny4t6DXe55NOlociREr2qcBEHidUk0Z/nIi97yJqT1aUYpPpq1MFzwoFKNASd5Gg==}
     engines: {node: '>=16'}
 
   dom-accessibility-api@0.5.16:
@@ -6139,7 +6139,7 @@ snapshots:
 
   dingbat-to-unicode@1.0.2: {}
 
-  docx@9.16.2:
+  docx@9.18.0:
     dependencies:
       '@types/node': 26.6.12
       fflate: 0.8.4

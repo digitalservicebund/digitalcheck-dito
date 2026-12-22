@@ -50,7 +50,7 @@
     "alpinejs": "^3.17.6",
     "astro": "^7.5.2",
     "astro-route-generator": "github:digitalservicebund/astro-route-generator#0.5.0",
-    "docx": "^9.16.2",
+    "docx": "^9.18.0",
     "file-saver": "^2.0.5",
     "form-graph-engine": "github:digitalservicebund/form-graph-engine#v0.0.10",
     "marked": "^18.4.2",
