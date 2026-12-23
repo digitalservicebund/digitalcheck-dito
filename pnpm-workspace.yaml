@@ -7,5 +7,9 @@ overrides:
   # Remove when node-gyp/pacote support tar 8 or after migrating to @lizenz/checker.
   "node-gyp>tar": ^8.0.2
   "pacote>tar": ^8.0.2
+  # css-select 6 pulls domutils 3.x, which has a getFeed() OOM (fixed in domutils 4.1.0).
+  # Not exploitable here (svgo only uses selector matching, build-time, on our own SVGs).
+  # Remove when svgo depends on css-select >= 7.
+  "svgo>css-select": ^7.0.0
 packages:
   - .
