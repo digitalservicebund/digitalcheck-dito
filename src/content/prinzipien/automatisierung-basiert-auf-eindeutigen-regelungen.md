@@ -62,7 +62,7 @@
             "Können Pauschalen die Regelung und Umsetzung vereinfachen?",
             "Wird in der Regelung klar zwischen grundlegender Regel und Ausnahmen unterschieden? Sind die Ausnahmen klar definiert?",
             "Sind Ermessensspielräume nötig? Können für bestimmte Fallgruppen gebundene Entscheidungen festgelegt werden?",
-            "Ist trotz verbleibendem Ermessen eine Automatisierung anderer Prozessschritte möglich?",
+            "Lassen sich **andere** Prozessschritte trotz verbleibenden Ermessens automatisieren?",
           ],
         "Anwendung": [],
       },
