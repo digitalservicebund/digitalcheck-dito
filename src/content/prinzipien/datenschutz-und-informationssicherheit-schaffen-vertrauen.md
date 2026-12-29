@@ -15,12 +15,27 @@
         "Titel": "Stellen Sie den Datenschutz sicher",
         "Kurzbezeichnung": "Datenschutz",
         "Text": 'Für den Datenschutz sind nur personenbezogene Daten relevant. Um diese zu verarbeiten, muss eine geeignete Rechtsgrundlage existieren. "Datenverarbeitung" umfasst u. a. das Erheben, Speichern, Abfragen, Übermitteln, Verknüpfen oder Löschen von Daten ([s. Art. 4 Abs. 2 DSGVO](https://eur-lex.europa.eu/legal-content/DE/TXT/?qid=1532348683434&uri=CELEX%3A02016R0679-20160504)). Tauschen Sie sich mit Ihren Datenschutzbeauftragten aus oder kontaktieren Sie die [BfDI](https://www.bfdi.bund.de/DE/Home/home_node.html).',
+        "Leitfragen":
+          [
+            "Werden personenbezogene Daten verarbeitet? Sind diese besonders schützenswert, etwa Daten zur ethnischen Herkunft oder Gesundheitsdaten?",
+            "Werden nur notwendige Daten verarbeitet?",
+            "Haben Sie die rechtliche Basis geschaffen, um Daten zu verarbeiten? Ist der Zweck der Datenverarbeitung dargelegt?",
+            "Können überholte Datenschutzbedürfnisse abgeschafft werden?",
+            "Genügt die Regelung den Anforderungen an den Datenschutz in allen beteiligten Ländern und Institutionen, gegebenenfalls auch in anderen EU-Staaten?",
+          ],
         "Anwendung": [],
       },
       {
         "Titel": "Gewährleisten Sie die Informationssicherheit",
         "Kurzbezeichnung": "Informationssicherheit",
         "Text": "Informationssicherheit betrifft alle Arten von Daten, vor allem wirtschafts- oder sicherheitsrelevante. Alle Daten müssen sicher gespeichert und übertragen werden. Dies erschwert den missbräuchlichen Zugriff, etwa zum Erschleichen von Leistungen. Folgen Sie den [Empfehlungen des BSI](https://www.bsi.bund.de/DE/Themen/Oeffentliche-Verwaltung/oeffentliche-verwaltung_node.html).",
+        "Leitfragen":
+          [
+            "Werden eine geeignete, sichere Datenhaltung und sichere Übertragungswege vorgeschrieben?",
+            "Wurden Maßnahmen vorgeschrieben, um Betrugsversuche zu erschweren?",
+            "Wurden veraltete Informationssicherheitsbedürfnisse identifiziert und abgeschafft?",
+            "Gibt es passende, anerkannte [Nachweise oder Zertifizierungen](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/standards-und-zertifizierung_node.html), z. B. [ISO 27001](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/IT-Grundschutz/Zertifizierte-Informationssicherheit/zertifizierte-informationssicherheit.html)?",
+          ],
         "Anwendung": [],
       },
     ],

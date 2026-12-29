@@ -28,6 +28,7 @@
             {
               "Titel": "Dokumente nur nach Bedarf anfordern",
               "Erklaerung": "Prüfen Sie, ob eine Vorlagepflicht durch eine Vorhaltepflicht ersetzt werden kann oder sogar komplett entfallen kann.",
+              "Formulierungsbeispiel": "*Der Antragsteller hat die Belege für die Dauer von [X] Jahren **aufzubewahren** und der Behörde auf Verlangen für eine Prüfung zugänglich zu machen.*\n\nAnalog zu: [§ 50 Abs. 8 EStDV](https://www.gesetze-im-internet.de/estdv_1955/__50.html)",
             },
             {
               "Titel": "Ermöglichen Sie weiterhin alternative Kommunikationswege",
@@ -39,6 +40,7 @@
         "Titel": "Formulieren Sie die Regelung technologieoffen",
         "Kurzbezeichnung": "Technologieoffenheit",
         "Text": "**Prüfen Sie, ob die Nennung spezifischer Technologien notwendig bzw. gerechtfertigt ist.**\n\nWenn Sie Übertragungswege – wie DE-Mail oder PDF – festlegen, riskieren Sie, dass Ihre Regelung bald nicht mehr dem Stand der Technik entspricht.\n\nAndererseits kann die Nutzung etablierter Basisdienste die Umsetzung erleichtern und die Anwendung für Nutzende vereinfachen – im Sinne des Prinzips „[Etablierte Technologien ermöglichen effiziente Umsetzung](/prinzipien/etablierte-technologien-ermoeglichen-effiziente-umsetzung)“. Ob das sinnvoll ist, hängt vom konkreten Einzelfall ab.",
+        "Formulierungsbeispiel": "*„Der Antrag ist elektronisch oder schriftlich zu stellen.“* oder *„Der Antrag ist zu stellen.“*",
         "Anwendung": [],
       },
       {
@@ -61,6 +63,11 @@
         "Titel": "Denken Sie Barrierefreiheit von Anfang an mit",
         "Kurzbezeichnung": "Barrierefreiheit",
         "Text": "Digitale Angebote müssen nach [§ 12 a Behindertengleichstellungsgesetz](https://www.gesetze-im-internet.de/bgg/__12a.html) barrierefrei sein. Barrierefrei bedeutet, dass Menschen mit und ohne Behinderung das Angebot in gleicher Weise nutzen können. Da es viele unterschiedliche Arten von Behinderungen gibt, müssen viele Aspekte beachtet werden. Etwa die Aufbereitung für blinde und sehbehinderte Menschen oder Angebote in deutscher Gebärdensprache oder leichter Sprache.",
+        "Leitfragen":
+          [
+            "Haben Sie die Bedürfnisse von Menschen mit unterschiedlichen Arten von Behinderungen berücksichtigt?",
+          ],
+        "Formulierungsbeispiel": "- \"Die Beratung erfolgt in einer für den Leistungsberechtigten wahrnehmbaren Form\" ([§ 106 Abs. 1 SGB IX](https://www.gesetze-im-internet.de/sgb_9_2018/__106.html)). So eine Formulierung muss in einer Verordnung ausgestaltet werden.\n- [...] nach dem Stand der Technik auch die erforderlichen technischen und organisatorischen Verfahren festzulegen oder technischen Voraussetzungen zu schaffen dafür, dass [...] Daten [...] barrierefrei zur Verfügung gestellt und [...] barrierefrei verarbeitet werden können [...] ([§ 354 SGB V](https://www.gesetze-im-internet.de/sgb_5/__354.html))",
         "Anwendung":
           [
             {
@@ -73,6 +80,11 @@
         "Titel": "Stellen Sie eine nutzerfreundliche Umsetzung sicher",
         "Kurzbezeichnung": "Nutzerfreundlichkeit",
         "Text": "Barrierearme Angebote sind oft auch nutzerfreundlicher. Darüber hinaus macht eine nutzerzentrierte Entwicklung, die z. B. in kleinen Schritten agiert und Texte in einfacher Sprache oder mehrsprachig gestaltet, Ihr Angebot zugänglicher.",
+        "Leitfragen":
+          [
+            "Was ist die wichtigste Aufgabe aus Sicht der Nutzenden?",
+            "Ergeben sich für den Vollzug Anforderungen aus dem [Servicestandard](https://servicestandard.gov.de/)? Dieser stellt eine nutzerzentrierte Entwicklung sicher. Er unterstützt umsetzende Akteure dabei, die verbindlichen Qualitätsanforderungen zu erfüllen.",
+          ],
         "Anwendung": [],
       },
     ],
