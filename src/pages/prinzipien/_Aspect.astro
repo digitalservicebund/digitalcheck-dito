@@ -33,6 +33,15 @@ const number = `${prinzip.order}.${index + 1}`;
         <RichText markdown={aspect.Text} className={"space-y-16"} />
       )}
     </div>
+    {aspect.Leitfragen && (
+      <div class="space-y-16">
+        <h3 data-toc-ignore>Leitfragen</h3>
+        <RichText
+          markdown={aspect.Leitfragen.map((frage) => `- ${frage}`).join("\n")}
+          className="space-y-16"
+        />
+      </div>
+    )}
     {!!aspect.Anwendung.length && (
       <>
         <h3 data-toc-ignore>So wenden Sie den Aspekt an</h3>
@@ -55,6 +64,14 @@ const number = `${prinzip.order}.${index + 1}`;
           ))}
         </div>
       </>
+    )}
+    {aspect.Formulierungsbeispiel && (
+      <div class="space-y-16 self-stretch border border-gray-600 bg-green-200 p-24 max-w-a11y">
+        <h3 class="kern-heading-medium" data-toc-ignore>
+          Formulierungsbeispiel
+        </h3>
+        <RichText markdown={aspect.Formulierungsbeispiel} />
+      </div>
     )}
   </div>
 </section>

@@ -13,6 +13,8 @@ const prinzipAspektSchema = z.object({
   Titel: z.string(),
   Kurzbezeichnung: z.string(),
   Text: z.string(),
+  Leitfragen: z.array(z.string()).optional(),
+  Formulierungsbeispiel: z.string().optional(),
   Anwendung: z.array(prinzipAnwendungSchema),
 });
 

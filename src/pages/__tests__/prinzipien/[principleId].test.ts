@@ -28,6 +28,8 @@ const mockAspectApplication1_1 = {
 const mockAspect1 = {
   Titel: "Aspekt1",
   Text: "Aspekt 1.1 Text",
+  Leitfragen: ["Eine Leitfrage für 1.1"],
+  Formulierungsbeispiel: "Ein Formulierungsbeispiel für den Aspekt 1.1",
   Anwendung: [mockAspectApplication1_1],
   Kurzbezeichnung: "A1",
 };
@@ -150,5 +152,15 @@ describe("FivePrinciples Route - Integration Tests", () => {
         mockAspectApplication1_1.Formulierungsbeispiel,
       ),
     ).toBeInTheDocument();
+  });
+
+  it("renders guiding questions and example wording only where set", () => {
+    expect(screen.getByText("Eine Leitfrage für 1.1")).toBeInTheDocument();
+    expect(
+      screen.getByText(mockAspect1.Formulierungsbeispiel),
+    ).toBeInTheDocument();
+    expect(
+      screen.getAllByRole("heading", { name: "Leitfragen", level: 3 }),
+    ).toHaveLength(1);
   });
 });

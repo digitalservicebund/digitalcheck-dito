@@ -15,12 +15,25 @@
         "Titel": "Ermöglichen Sie die Nutzung etablierter, öffentlicher Lösungen",
         "Kurzbezeichnung": "Vorhandene Lösungen",
         "Text": "Lösungen sind u. a. öffentliche Basisdienste, Softwarearchitekturen oder Komponentenbibliotheken. [Eine Übersicht finden Sie im Rahmen des OZG](https://www.digitale-verwaltung.de/Webs/DV/DE/onlinezugangsgesetz/rahmenarchitektur/basisdienste-basiskomponenten/basisdienste-basiskomponenten-node.html). Die Wiederverwendung existierender Lösungen spart Zeit und verringert den Erfüllungsaufwand für Entwicklung und Betrieb. Einheitliche Systeme, wie z. B. ein nationales Postfach, sind für Nutzende oft einfacher zu bedienen und erleichtern die Zusammenarbeit zwischen Behörden.\n\nGestalten Sie die Regelung so, dass Sie die Nutzung dieser Lösungen ermöglichen oder sogar vorschreiben. Sollte es keine etablierte Lösung geben, formulieren Sie die Regelung technologieoffen.",
+        "Leitfragen":
+          [
+            "Wie viel Spielraum bzw. Standardisierung brauchen die umsetzenden Akteurinnen und Akteure? Das hängt auch davon ab, ob Sie an einem Gesetz oder einer Verordnung arbeiten.",
+            "Existieren für die beschriebenen digitalen Prozesse bereits etablierte, technische Lösungen? Ermöglicht die Regelung die Nutzung dieser Systeme bzw. den Anschluss an sie?",
+            "Sind EU-Vorgaben – wie [eIDAS](https://www.personalausweisportal.de/Webs/PA/DE/verwaltung/eIDAS-verordnung-der-EU/eidas-verordnung-der-eu-node.html) oder [NIS2](https://www.bsi.bund.de/DE/Themen/Regulierte-Wirtschaft/NIS-2-regulierte-Unternehmen/NIS-2-FAQ/FAQ-zu-NIS-2_node.html) – oder [technische Richtlinien des BSI](https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/technische-richtlinien_node.html) relevant?",
+            "Wurde untersucht, ob bereits [existierende europäische Interoperabilitätslösungen](https://interoperable-europe.ec.europa.eu/solutions) wiederverwendet werden könnten?",
+          ],
+        "Formulierungsbeispiel": "- Sie können die Technologie bereits im Gesetz festschreiben und in der Verordnung ausdefinieren. Tauschen Sie sich dafür mit den umsetzenden Akteurinnen und Akteuren aus und nutzen Sie unseren [Support](/kontakt).\n- Beispiele für technologieoffene Formulierungen finden Sie z. B. im Handbuch der Rechtsförmlichkeit ([4. Auflage, Teil B, 3.4. Verweisungen auf technische Regeln](https://www.bmj.de/SharedDocs/Publikationen/DE/Fachpublikationen/Handbuch_der_Rechtsfoermlichkeit_4.pdf?__blob=publicationFile&v=1#page=95)).",
         "Anwendung": [],
       },
       {
         "Titel": "Bevorzugen Sie Open-Source-Software und offene Spezifikationen",
         "Kurzbezeichnung": "Open-Source-Software",
         "Text": "Open Source bedeutet, dass der Quellcode eines IT-Systems veröffentlicht ist. Offene Spezifikationen beschreiben öffentlich, was ein IT-System genau leistet. Beide stärken Transparenz und Wiederverwendbarkeit (vgl. [Koalitionsvertrag 18. Legislaturperiode](https://www.bundestag.de/resource/blob/194886/696f36f795961df200fb27fb6803d83e/koalitionsvertrag-data.pdf#page=152) oder [Servicestandard](https://servicestandard.gov.de/)). Dies ermöglicht die Nachvollziehbarkeit der technischen Lösung und verhindert die Abhängigkeit von einzelnen Software-Anbietern. Weitere Informationen erhalten Sie beim [Zentrum für digitale Souveränität](https://www.zendis.de/).",
+        "Leitfragen":
+          [
+            "Wird der Einsatz von Open-Source-Software ermöglicht und gefördert?",
+            "Werden gegebenenfalls bei Neuentwicklung Quelloffenheit und offene Spezifikationen vorgeschrieben?",
+          ],
         "Anwendung": [],
       },
     ],

@@ -15,6 +15,11 @@
         "Titel": "Nutzen Sie harmonisierte Rechtsbegriffe",
         "Kurzbezeichnung": "Harmonisierung von Rechtsbegriffen",
         "Text": "Um wiederverwendet zu werden, müssen Daten die gleiche inhaltliche Bedeutung haben, d. h. semantisch interoperabel sein. Dafür müssen die Rechtsbegriffe einheitlich definiert und verwendet werden.\n\nEs kann nötig sein, Begriffe über Ihren Rechtsbereich hinaus zu harmonisieren, um bestehende Daten zu verwenden. Ist dies nicht möglich, können Sie die Informationen möglicherweise aus verschiedenen Datenpunkten zusammensetzen, etwa das Einkommen aus Gehalt und weiteren Einnahmen.",
+        "Leitfragen":
+          [
+            "Haben diese Begriffe innerhalb und außerhalb Ihres Rechtsbereichs die gleiche Bedeutung? Ist eine übergreifende Harmonisierung nötig?",
+            "Haben Sie die Konsistenz zu Regelwerken der EU und von anderen EU-Staaten betrachtet?",
+          ],
         "Anwendung":
           [
             {
@@ -31,24 +36,46 @@
         "Titel": "Nutzen Sie existierende Daten",
         "Kurzbezeichnung": "Existierende Daten nachnutzen",
         "Text": "Überprüfen Sie, ob Daten schon an anderer Stelle zur Verfügung stehen und genutzt werden können. Optimalerweise wird auf die Originaldaten zugegriffen, statt diese zu kopieren. Für einen Datenaustausch zwischen Behörden müssen Sie dann eine geeignete Rechtsgrundlage schaffen.",
+        "Leitfragen":
+          [
+            "Können existierende verwaltungsinterne oder öffentliche Daten wiederverwendet werden? Recherchieren Sie u. a. auf [verwaltungsdaten-informationsplattform.de](https://www.verwaltungsdaten-informationsplattform.de/) oder [data.gov.de](https://data.gov.de/).",
+            "Genügen die Daten den Anforderungen an Qualität und Aktualität oder sollten Kontrolldaten erhoben werden? Stehen Löschfristen einer Nachnutzung im Wege?",
+          ],
         "Anwendung": [],
       },
       {
         "Titel": "Machen Sie erhobene Daten für andere nutzbar",
         "Kurzbezeichnung": "Datennachnutzung ermöglichen",
         "Text": "Müssen neue Daten erhoben werden, sollten Sie eine Nachnutzung dieser Daten ermöglichen.",
+        "Leitfragen":
+          [
+            "Stehen der Nachnutzung der Daten rechtliche Beschränkungen im Weg? Können erhobene Daten sogar öffentlich geteilt werden?",
+            "Wie werden die Daten verwaltet? Sind die Verantwortlichkeiten klar?",
+            "Ist ein transeuropäischer Datenaustausch möglich? Gibt es passende Lizenzmodelle?",
+          ],
         "Anwendung": [],
       },
       {
         "Titel": "Nutzen Sie bestehende technische Standards",
         "Kurzbezeichnung": "Technische Standards nutzen",
         "Text": "Nutzen Sie geeignete technische Standards, wie z. B. Datenaustauschformate, um den Austausch zwischen IT-Systemen zu begünstigen. Möglicherweise ist es sinnvoll, diese in der Regelung vorzuschreiben.\n\nInformationen zu Standards der öffentlichen Verwaltung erhalten Sie bei der [FITKO](https://www.fitko.de/), auf den Seiten des [XÖV](https://www.xoev.de/) mit zugehörigem [XRepository](https://www.xrepository.de/) und auf der [Verwaltungsdaten-Informationsplattform](https://www.verwaltungsdaten-informationsplattform.de).",
+        "Leitfragen":
+          [
+            "Welche Datenformate existieren bereits? Muss gegebenenfalls ein neuer Standard entwickelt oder ein bestehender Standard erweitert werden?",
+            "Wurde beachtet, wie die Daten übertragen werden sollen?",
+          ],
         "Anwendung": [],
       },
       {
         "Titel": "Suchen Sie frühzeitig den Austausch mit allen Beteiligten",
         "Kurzbezeichnung": "Frühzeitigen Austausch suchen",
         "Text": "Neben rein technischen Voraussetzungen gilt es auch zu beachten, wie sich organisatorische Aspekte auf die Umsetzung Ihres Vorhabens auswirken. Hier hilft der Austausch mit anderen Beteiligten, wie z. B. den Behörden oder IT-Beauftragten.",
+        "Leitfragen":
+          [
+            "Wie viel Vorlauf benötigen beteiligte Unternehmen, um IT-Systeme anzupassen oder umzustellen?",
+            "Wie ist die Erfahrung mit existierenden Systemen?",
+            "Besteht die Möglichkeit, im Zuge des Vorhabens auch IT-Verfahren zu modernisieren? Wie können alle Beteiligten davon profitieren?",
+          ],
         "Anwendung": [],
       },
     ],
